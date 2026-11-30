@@ -1,0 +1,4 @@
+Output only an (itinerary-rules ...) program.
+
+Request:
+Make sure every evening after 6pm stays free, keep $250 aside for emergencies, and don't let activities overlap. Also loop through each day and drop the cheapest activity if a day has more than 4.

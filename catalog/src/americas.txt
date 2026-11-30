@@ -1,0 +1,180 @@
+## New York, USA
+Museum of Modern Art|Art|See Van Gogh's Starry Night and modern masterpieces.|30|4.6|2.5|Midtown|1|M|icon
+American Museum of Natural History|Museums|See dinosaurs, the blue whale and the planetarium.|28|4.7|3|Upper West Side|1|X|fam
+9/11 Memorial and Museum|History|Visit the memorial pools and museum.|33|4.8|2.5|Lower Manhattan|1|M|book
+Staten Island Ferry|Sightseeing|Ride the free ferry past the Statue of Liberty.|0|4.6|1|Whitehall Terminal|0|E|gem;fam
+Grand Central Terminal|Architecture|See the famous main concourse and its sky ceiling.|0|4.7|0.5|Midtown|1|X|
+Greenwich Village Walk|Local Culture|Explore Washington Square and village streets.|0|4.6|2|Greenwich Village|0|A|
+Jazz at the Village Vanguard|Nightlife|Hear live jazz in a legendary basement club.|45|4.8|2|Greenwich Village|1|E|book
+Smorgasburg Food Market|Food|Taste dozens of vendors at the weekend food market.|30|4.5|2|Williamsburg|0|A|fam
+## Philadelphia, USA
+Barnes Foundation|Art|See Impressionist masterpieces in their original arrangement.|30|4.7|2|Parkway|1|M|
+Cheesesteak Showdown|Food|Compare cheesesteaks at Pat's and Geno's.|20|4.3|1|South Philly|0|X|fam
+Elfreth's Alley|History|Walk the oldest continuously lived-in street in America.|0|4.5|0.5|Old City|0|X|
+Rodin Museum|Art|See The Thinker and sculptures in a garden setting.|15|4.6|1|Parkway|1|A|gem
+Italian Market|Food|Shop the open-air 9th Street market.|0|4.4|1.5|South Philly|0|M|
+Longwood Gardens Day Trip|Nature|See conservatories, fountains and gardens.|30|4.8|5|Kennett Square|0|M|fam;rom
+Philadelphia Zoo|Family|Visit America's first zoo.|30|4.5|3|Fairmount Park|0|M|fam
+Spruce Street Harbor Park|Relaxation|Relax in hammocks with lights by the river.|0|4.5|2|Penn's Landing|0|E|fam
+## Washington, D.C., USA
+Lincoln Memorial at Sunset|History|See the memorial and Reflecting Pool at dusk.|0|4.9|1|National Mall|0|E|icon
+National Museum of African American History and Culture|Museums|Explore African American history and culture.|0|4.9|3|National Mall|1|M|book
+Library of Congress|Architecture|See the ornate Great Hall of the Jefferson Building.|0|4.8|1.5|Capitol Hill|1|M|
+Arlington National Cemetery|History|Visit the Tomb of the Unknown Soldier.|0|4.8|2.5|Arlington|0|M|
+Kennedy Center Millennium Stage|Nightlife|Catch a free nightly performance.|0|4.7|1|Foggy Bottom|1|E|
+National Zoo|Family|See giant pandas and other animals, free entry.|0|4.5|3|Woodley Park|0|M|fam
+Tidal Basin Paddle Boats|Relaxation|Paddle past the Jefferson Memorial.|40|4.5|1|Tidal Basin|0|A|fam;rom
+Eastern Market|Food|Shop the historic market on weekends.|0|4.5|1.5|Capitol Hill|1|M|
+## Chicago, USA
+Field Museum|Museums|Meet Sue the T. rex and natural history exhibits.|30|4.7|3|Museum Campus|1|X|fam
+Shedd Aquarium|Family|See sea life from the Great Lakes to the Amazon.|40|4.6|2.5|Museum Campus|1|X|fam
+Second City Comedy Show|Nightlife|Watch improv at the famous comedy theater.|40|4.7|2|Old Town|1|E|book
+Wrigley Field Tour|Sightseeing|Tour the historic home of the Chicago Cubs.|30|4.7|1.5|Wrigleyville|0|A|fam
+Garfield Park Conservatory|Nature|Walk through glass houses of plants for free.|0|4.7|1.5|Garfield Park|1|X|gem
+Chicago Riverwalk|Sightseeing|Walk the river with cafés and architecture.|0|4.7|1.5|Downtown|0|E|
+Lincoln Park Zoo|Family|Visit a free city zoo by the lake.|0|4.6|2.5|Lincoln Park|0|M|fam
+Chicago Hot Dog Tasting|Food|Try a "dragged through the garden" hot dog.|10|4.5|0.5|Downtown|0|X|
+## San Francisco, USA
+Lombard Street|Sightseeing|See the famous crooked street.|0|4.4|0.5|Russian Hill|0|M|
+Fisherman's Wharf and Sea Lions|Family|See sea lions at Pier 39.|0|4.4|1.5|Fisherman's Wharf|0|A|fam
+SFMOMA|Art|Explore modern art across seven floors.|30|4.6|2.5|SoMa|1|A|
+Palace of Fine Arts|Architecture|Walk around the classical rotunda and lagoon.|0|4.8|1|Marina|0|M|rom
+Mission District Murals|Art|See the painted alleys of Balmy and Clarion.|0|4.6|1.5|Mission|0|A|gem
+Exploratorium|Family|Try hands-on science exhibits on the pier.|40|4.7|3|Pier 15|1|X|fam
+Twin Peaks|Sightseeing|See the city from one of its highest hills.|0|4.6|1|Twin Peaks|0|E|rom
+Napa Valley Wine Day Trip|Food|Tour vineyards and tasting rooms.|150|4.7|9|Napa Valley|0|M|book
+## Los Angeles, USA
+Los Angeles County Museum of Art|Art|See Urban Light and a vast art collection.|25|4.6|2.5|Miracle Mile|1|A|
+The Broad|Art|See contemporary art and the Infinity Mirror Room.|0|4.6|1.5|Downtown|1|M|book
+Malibu Beaches|Relaxation|Drive the coast to El Matador and Zuma.|0|4.7|4|Malibu|0|A|rom
+Warner Bros. Studio Tour Hollywood|Sightseeing|Tour working film and TV sets.|70|4.7|3|Burbank|1|X|fam;book
+Runyon Canyon Hike|Adventure|Hike a popular trail with city views.|0|4.5|1.5|Hollywood Hills|0|M|act
+The Original Farmers Market|Food|Eat at stalls in the historic market.|20|4.6|1.5|Fairfax|0|A|fam
+La Brea Tar Pits|Museums|See Ice Age fossils pulled from the tar.|18|4.5|2|Miracle Mile|1|X|fam
+Little Tokyo and Arts District|Local Culture|Explore Japanese shops and murals.|0|4.5|2|Downtown|0|A|
+## Miami, USA
+Pérez Art Museum Miami|Art|See contemporary art by the bay.|16|4.5|2|Museum Park|1|A|
+Key Biscayne Beaches|Relaxation|Relax at Crandon Park and Bill Baggs lighthouse.|8|4.7|4|Key Biscayne|0|A|fam
+Bayside Marketplace|Shopping|Shop and eat by the marina.|0|4.3|1.5|Downtown|0|E|
+Frost Science Museum|Family|See the aquarium and planetarium.|30|4.6|3|Museum Park|1|X|fam
+Coral Gables and Venetian Pool|Relaxation|Swim in a pool carved from coral rock.|20|4.6|2|Coral Gables|0|A|gem
+Key West Day Trip|Sightseeing|Drive the Overseas Highway to Key West.|90|4.6|12|Key West|0|M|
+Cuban Coffee at Versailles|Food|Drink cafecito at the famous Cuban restaurant.|10|4.5|1|Little Havana|1|M|
+Jet Ski Tour|Adventure|Ride a jet ski past Miami's skyline.|120|4.7|1|Biscayne Bay|0|A|act;book
+## New Orleans, USA
+Preservation Hall|Nightlife|Hear traditional jazz in an intimate hall.|35|4.8|1|French Quarter|1|E|book;icon
+St. Louis Cathedral and Jackson Square|History|See the cathedral and artists around the square.|0|4.7|1|French Quarter|0|X|
+Cemetery Tour|History|Tour St. Louis Cemetery No. 1 with a guide.|25|4.6|1|Tremé|0|M|
+Magazine Street Shopping|Shopping|Browse boutiques and antique shops.|0|4.5|2|Uptown|0|A|
+St. Charles Streetcar|Sightseeing|Ride the oldest running streetcar line.|1|4.6|1.5|St. Charles Avenue|0|X|fam
+New Orleans Museum of Art and Sculpture Garden|Art|See art and a free sculpture garden.|15|4.6|2|City Park|1|A|
+Po'boy and Gumbo Lunch|Food|Eat classic Creole dishes.|20|4.6|1|French Quarter|1|A|
+Mardi Gras World|Family|See floats being built for Mardi Gras.|23|4.6|1.5|Warehouse District|1|X|fam
+## Las Vegas, USA
+Bellagio Fountains|Sightseeing|Watch the free fountain show.|0|4.8|0.5|The Strip|0|E|rom;icon
+Hoover Dam Tour|History|Tour the massive dam on the Colorado River.|30|4.7|4|Boulder City|0|M|
+Valley of Fire State Park|Nature|Hike red sandstone formations.|10|4.8|5|Valley of Fire|0|M|act
+The Mob Museum|Museums|Learn about organized crime history.|30|4.7|2.5|Downtown|1|X|
+Sphere Experience|Sightseeing|See the immersive show inside the Sphere.|90|4.6|1.5|The Strip|1|E|book
+Seven Magic Mountains|Art|See the giant colorful rock towers.|0|4.4|1|Jean|0|M|gem
+Venetian Gondola Ride|Relaxation|Ride a gondola inside the Venetian resort.|35|4.3|0.5|The Strip|1|E|rom
+Helicopter Night Flight|Adventure|Fly over the lit-up Strip.|120|4.7|0.5|The Strip|0|E|book
+## Honolulu, USA
+Bishop Museum|Museums|Learn about Hawaiian culture and history.|28|4.6|2.5|Kalihi|1|M|
+Lanikai Pillbox Hike|Adventure|Hike to bunkers over Lanikai Beach.|0|4.7|1.5|Kailua|0|M|act
+Kailua Beach Kayak|Adventure|Paddle to the Mokulua islands.|70|4.7|4|Kailua|0|M|act
+Manoa Falls Trail|Nature|Hike through rainforest to a waterfall.|7|4.5|2|Manoa|0|M|fam
+Luau Dinner Show|Local Culture|Eat Hawaiian food and watch hula.|130|4.5|3|Ko Olina|0|E|book;fam
+Ala Moana Beach Park|Relaxation|Swim at a calm city beach.|0|4.6|2|Ala Moana|0|A|fam
+Kualoa Ranch Tour|Adventure|See the valley where movies were filmed.|60|4.7|2|Kualoa|0|M|fam
+Waikiki Sunset Catamaran|Relaxation|Sail off Waikiki at sunset.|50|4.6|1.5|Waikiki|0|E|rom
+## Toronto, Canada
+Art Gallery of Ontario|Art|See Canadian and European art.|30|4.7|2.5|Grange Park|1|A|
+Casa Loma|History|Tour a Gothic Revival castle.|40|4.5|2|Casa Loma|1|M|fam
+Ripley's Aquarium of Canada|Family|Walk through an underwater tunnel.|45|4.6|2|Downtown|1|X|fam
+Rogers Centre Blue Jays Game|Sightseeing|Watch a Toronto Blue Jays baseball game.|40|4.5|3|Downtown|1|E|fam
+Graffiti Alley|Art|See the alley covered in colorful street art.|0|4.4|0.5|Queen West|0|A|gem
+Harbourfront Centre|Local Culture|Enjoy free events by the lake.|0|4.5|2|Harbourfront|0|A|fam
+Bata Shoe Museum|Museums|See footwear across 4,500 years.|14|4.5|1.5|The Annex|1|X|gem
+Peameal Bacon Sandwich|Food|Try Toronto's classic sandwich.|10|4.5|0.5|St. Lawrence Market|1|M|
+## Vancouver, Canada
+Vancouver Aquarium|Family|See sea otters and marine life.|45|4.5|2.5|Stanley Park|1|X|fam
+Kitsilano Beach|Relaxation|Relax at a beach with mountain views.|0|4.6|2|Kitsilano|0|A|fam
+Queen Elizabeth Park|Nature|See gardens at the city's highest point.|0|4.7|1.5|Little Mountain|0|M|
+Sea to Sky Gondola|Sightseeing|Ride a gondola up over Howe Sound to trails and views.|60|4.7|3|Squamish|0|M|
+Lynn Canyon Suspension Bridge|Nature|Cross a free suspension bridge.|0|4.6|2|North Vancouver|0|M|fam;gem
+Vancouver Art Gallery|Art|See works by Emily Carr and West Coast artists.|30|4.3|1.5|Downtown|1|A|
+Richmond Night Market|Food|Eat Asian street food (summer).|10|4.4|2|Richmond|0|E|fam
+Dr. Sun Yat-Sen Classical Chinese Garden|Nature|Walk a peaceful Ming-style garden in Chinatown.|16|4.5|1|Chinatown|0|A|
+## Montreal, Canada
+Saint Joseph's Oratory|History|Visit the giant domed basilica on Mount Royal.|0|4.7|1.5|Côte-des-Neiges|1|M|
+Montreal Botanical Garden|Nature|Explore the Chinese, Japanese and First Nations gardens.|22|4.7|3|Olympic Park|0|M|fam
+Underground City|Shopping|Walk the network of tunnels and shops.|0|4.2|2|Downtown|1|X|
+Atwater Market|Food|Shop for local produce and maple products.|0|4.6|1|Saint-Henri|1|M|
+Lachine Canal Bike Path|Nature|Cycle along the old industrial canal to Atwater Market.|10|4.7|2|Lachine Canal|0|A|act
+Pointe-à-Callière Museum|Museums|See archaeology of the city's origins.|25|4.6|2|Old Montreal|1|X|
+Poutine Tasting|Food|Try fries, cheese curds and gravy at a local diner.|12|4.5|1|Plateau|1|X|fam
+Jazz Club Evening|Nightlife|Hear live jazz at a classic downtown club.|20|4.6|2|Downtown|1|E|
+## Mexico City, Mexico
+Palacio de Bellas Artes|Architecture|See murals and the Art Nouveau palace.|5|4.8|1.5|Centro|1|M|icon
+Templo Mayor|History|Explore the ruins of the Aztec temple.|5|4.7|2|Centro|0|M|
+Coyoacán Walk|Local Culture|Stroll colonial streets and the market.|0|4.7|2.5|Coyoacán|0|A|
+Ballet Folklórico|Local Culture|Watch traditional Mexican dance at the Palacio de Bellas Artes.|40|4.8|2|Bellas Artes|1|E|book
+Mercado de San Juan|Food|Taste exotic foods in a gourmet market.|15|4.5|1.5|Centro|1|M|
+Roma and Condesa Walk|Local Culture|Explore leafy streets, parks and cafés.|0|4.7|2|Roma Norte|0|A|
+Mezcal Tasting|Food|Taste artisanal mezcals from Oaxaca with a guide.|35|4.7|1.5|Roma Norte|1|E|
+Soumaya Museum|Art|See Rodin in a shining modern building.|0|4.6|1.5|Polanco|1|A|
+## Cancún, Mexico
+Coba Ruins|History|Bike through the jungle to Mayan pyramids.|25|4.6|4|Coba|0|M|act
+Holbox Island Day Trip|Relaxation|Visit a car-free island with sandy streets and flamingos.|80|4.5|10|Holbox|0|M|
+Puerto Morelos Reef Snorkel|Adventure|Snorkel the protected coral reef off Puerto Morelos.|50|4.7|3|Puerto Morelos|0|M|act;fam
+Mayan Museum of Cancún|Museums|See Mayan artifacts and a small archaeological site.|5|4.4|1.5|Hotel Zone|1|A|
+Xel-Há Park|Family|Snorkel an inlet and float down a river in a natural park.|100|4.6|8|Xel-Há|0|M|fam;book
+Playa del Carmen Fifth Avenue|Shopping|Shop and eat on the pedestrian street.|0|4.4|3|Playa del Carmen|0|E|
+Valladolid Day Trip|Local Culture|Visit a colonial town and swim in a cenote.|60|4.6|8|Valladolid|0|M|
+Sunset Lagoon Cruise|Relaxation|Cruise the Nichupté Lagoon at sunset.|60|4.5|2|Nichupté Lagoon|0|E|rom
+## Rio de Janeiro, Brazil
+Ipanema Beach|Relaxation|Relax on the famous beach and watch the sunset at Arpoador.|0|4.8|3|Ipanema|0|A|icon
+Santa Teresa Neighborhood|Local Culture|Explore artistic hilltop streets by the old tram.|0|4.6|2|Santa Teresa|0|A|
+Museum of Tomorrow|Museums|Explore science in a futuristic building.|6|4.5|2|Praça Mauá|1|X|
+Feira de São Cristóvão|Food|Taste northeastern Brazilian food and forró music.|20|4.4|2|São Cristóvão|1|E|
+Hang Gliding|Adventure|Glide down over São Conrado beach.|150|4.9|2|Pedra Bonita|0|M|act;book
+Pedra do Telégrafo|Adventure|Hike to the famous rock photo spot.|0|4.5|4|Guaratiba|0|M|act
+Real Gabinete Português de Leitura|Architecture|See a stunning 19th-century Portuguese reading room.|0|4.8|0.5|Centro|1|M|gem
+Caipirinha Class|Food|Learn to make Brazil's national cocktail.|30|4.6|1.5|Copacabana|1|E|
+## Buenos Aires, Argentina
+El Ateneo Grand Splendid|Shopping|Browse a bookstore in an old theater.|0|4.8|1|Recoleta|1|X|gem
+Plaza de Mayo and Casa Rosada|History|See the historic square and pink palace.|0|4.5|1|Microcentro|0|M|
+MALBA Museum|Art|See Latin American art, including Frida Kahlo and Botero.|15|4.6|2|Palermo|1|A|
+Football Match at La Bombonera|Sightseeing|Watch a Boca Juniors football match in a famous stadium.|90|4.7|4|La Boca|0|E|book
+Parrilla Cooking Class|Food|Learn to grill Argentine asado with empanadas and wine.|80|4.7|3|Palermo|1|E|
+Milonga Tango Night|Nightlife|Dance or watch locals at a traditional tango milonga.|10|4.6|3|San Telmo|1|E|
+Puerto Madero Walk|Sightseeing|Walk the docks and Puente de la Mujer.|0|4.5|1.5|Puerto Madero|0|E|rom
+Wine Tasting|Food|Taste Argentine Malbec and Torrontés with a sommelier.|50|4.7|1.5|Palermo|1|E|
+## Lima, Peru
+San Francisco Monastery Catacombs|History|Tour catacombs under the monastery.|5|4.6|1|Historic Centre|1|M|
+Pachacamac Ruins|History|Visit a large pre-Inca temple complex south of Lima.|20|4.5|3|Pachacamac|0|M|
+Surquillo Market|Food|Taste tropical fruits and juices with local shoppers.|10|4.5|1.5|Surquillo|1|M|gem
+Pisco Sour Class|Food|Learn to make Peru's famous pisco sour cocktail.|35|4.7|1.5|Miraflores|1|E|
+Lima Art Museum (MALI)|Art|See 3,000 years of Peruvian art.|10|4.6|2|Parque de la Exposición|1|A|
+Surf Lesson at Miraflores|Adventure|Learn to surf on the beginner waves below the Miraflores cliffs.|40|4.6|2|Miraflores|0|M|act
+Ballestas Islands Day Trip|Nature|Boat to islands full of sea lions, penguins and birds.|100|4.5|12|Paracas|0|M|fam
+Gastronomic Dinner|Food|Taste a modern Peruvian tasting menu at a top restaurant.|150|4.8|3|Miraflores|1|E|book;rom
+## Cusco, Peru
+Qorikancha Temple|History|See the Inca Temple of the Sun under a colonial church.|10|4.6|1|Historic Centre|1|M|
+San Blas Neighborhood|Local Culture|Explore the hilly artisans' quarter and its little plaza.|0|4.7|1.5|San Blas|0|A|gem
+Moray and Maras Salt Mines|History|See circular Inca terraces and terraced salt pans.|50|4.7|6|Sacred Valley|0|M|
+Pisac Market and Ruins|History|Visit the craft market and the hilltop Inca ruins.|40|4.6|6|Pisac|0|M|
+Humantay Lake Hike|Adventure|Hike to a turquoise glacier lake below Salkantay.|60|4.7|12|Soraypampa|0|M|act
+Museum of Pre-Columbian Art|Art|See ancient Peruvian art in a colonial mansion.|7|4.6|1|Historic Centre|1|A|
+Cusco Planetarium|Family|Learn Inca astronomy and see the southern sky through telescopes.|25|4.8|1.5|Cusco outskirts|1|E|fam;gem
+Inca Trail Short Hike|Adventure|Hike the one-day Inca Trail ending at Machu Picchu.|500|4.8|12|Machu Picchu|0|M|act;book
+## Cartagena, Colombia
+Palace of the Inquisition|History|See the colonial palace and its history of the Inquisition.|7|4.4|1|Walled City|1|M|
+Las Bóvedas|Shopping|Shop for crafts in former dungeons inside the city walls.|0|4.3|1|Walled City|1|A|
+La Popa Monastery|History|Visit a hilltop monastery with views over the city.|5|4.5|1.5|Cerro de la Popa|0|M|
+Playa Blanca|Relaxation|Relax on the white-sand beach of the Barú peninsula.|25|4.4|6|Barú|0|M|
+Café del Mar Sunset|Nightlife|Watch the sunset with a drink on the old city walls.|20|4.5|1.5|Walled City|0|E|rom
+Zenú Gold Museum|Museums|See pre-Columbian gold of the Zenú people, free entry.|0|4.4|1|Walled City|1|A|gem
+Chiva Bus Party|Nightlife|Ride a colorful open-air party bus with live music.|30|4.4|3|City-wide|0|E|
+San Basilio de Palenque Day Trip|Local Culture|Visit the first free African town in the Americas.|70|4.6|7|San Basilio de Palenque|0|M|gem

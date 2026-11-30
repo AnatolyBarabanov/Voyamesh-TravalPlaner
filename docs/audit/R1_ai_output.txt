@@ -1,0 +1,9 @@
+(trip-preferences
+  (interests History Food Family)
+  (max-activity-cost 80)
+  (minimum-rating 4))
+(itinerary-rules
+  (no-overlap)
+  (max-daily-activities 3)
+  (protect "Vatican Museums Tour")
+  (protect "Colosseum Tour"))

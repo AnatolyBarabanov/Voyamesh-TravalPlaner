@@ -1,0 +1,4 @@
+(itinerary-rules
+  (no-overlap)
+  (max-daily-activities 4)
+  (budget-limit 250))

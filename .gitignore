@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local database (created and seeded on first run)
+data/*.db
+
+# Secrets: never commit API keys
+.streamlit/secrets.toml
+.env
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Racket build output
+compiled/

@@ -1,0 +1,189 @@
+## Tokyo, Japan
+Tokyo Skytree|Sightseeing|See Tokyo from Japan's tallest tower.|25|4.6|1.5|Oshiage|1|E|fam
+Shinjuku Gyoen Garden|Nature|Walk Japanese, French and English gardens.|4|4.7|2|Shinjuku|0|M|rom
+Golden Gai Bars|Nightlife|Squeeze into tiny bars in narrow alleys.|20|4.5|2|Shinjuku|1|E|gem
+Harajuku and Takeshita Street|Shopping|See street fashion and sweet crêpes.|0|4.4|2|Harajuku|0|A|fam
+Tokyo National Museum|Museums|See samurai armor and Japanese art.|7|4.6|2.5|Ueno Park|1|M|
+Sumo Morning Practice|Local Culture|Watch wrestlers train at a sumo stable.|60|4.7|2|Ryōgoku|1|M|book;gem
+Ghibli Museum|Family|Explore the world of Studio Ghibli films.|10|4.6|2|Mitaka|1|X|fam;book
+Ramen Tasting in Shinjuku|Food|Try rich ramen at a popular shop.|12|4.6|1|Shinjuku|1|X|
+## Kyoto, Japan
+Philosopher's Path|Nature|Walk the canal path lined with cherry trees.|0|4.6|1.5|Higashiyama|0|M|rom
+Ginkaku-ji Silver Pavilion|History|Visit the Zen temple and moss garden.|5|4.5|1|Higashiyama|0|M|
+Kyoto Imperial Palace|History|Walk the grounds of the former imperial residence.|0|4.4|1.5|Kamigyō|0|M|
+Sanjūsangen-dō|History|See 1,001 golden statues of Kannon.|6|4.7|1|Higashiyama|1|A|
+Kimono Rental Stroll|Local Culture|Wear a kimono through old streets.|40|4.6|3|Higashiyama|0|M|fam
+Ryōan-ji Rock Garden|History|Sit beside Japan's famous Zen rock garden.|5|4.5|1|Ukyō|0|M|
+Kaiseki Dinner|Food|Taste a multi-course Kyoto meal.|120|4.8|2|Gion|1|E|book;rom
+Kyoto Railway Museum|Family|See steam locomotives and bullet trains.|9|4.6|2.5|Umekōji|1|X|fam
+## Osaka, Japan
+Sumiyoshi Taisha Shrine|History|Visit one of Japan's oldest shrines.|0|4.6|1|Sumiyoshi|0|M|gem
+Shinsaibashi Shopping Arcade|Shopping|Shop the long covered arcade.|0|4.4|2|Shinsaibashi|1|A|
+Osaka Museum of Housing and Living|Museums|Walk a life-size Edo-era street.|6|4.5|1.5|Tenjinbashi|1|X|fam
+Takoyaki Making Class|Food|Make octopus balls with a local.|30|4.7|1.5|Namba|1|A|fam
+Tempozan Ferris Wheel|Sightseeing|Ride the giant wheel by the bay.|8|4.4|0.5|Osaka Bay|0|E|rom
+Nara Day Trip|History|See Tōdai-ji's Great Buddha and the deer.|10|4.8|6|Nara|0|M|fam
+Expo '70 Commemorative Park|Nature|See the Tower of the Sun and gardens.|3|4.5|2|Suita|0|A|
+Spa World|Relaxation|Soak in themed hot spring baths.|15|4.1|3|Shinsekai|1|E|
+## Seoul, South Korea
+Changdeokgung Palace and Secret Garden|History|Tour a UNESCO palace and garden.|10|4.7|2|Jongno|0|M|book
+Insadong Tea House|Local Culture|Drink traditional tea in Insadong.|10|4.5|1|Insadong|1|A|
+War Memorial of Korea|Museums|Learn Korea's military history with free exhibits.|0|4.7|2.5|Yongsan|1|X|fam
+Hongdae Night Out|Nightlife|Enjoy buskers and clubs in the student area.|20|4.5|3|Hongdae|0|E|
+Cheonggyecheon Stream Walk|Nature|Walk the restored stream downtown.|0|4.5|1|Jongno|0|E|rom
+Lotte World Tower Seoul Sky|Sightseeing|See Seoul from a glass-floor deck.|25|4.6|1.5|Jamsil|1|E|
+Jjimjilbang Spa|Relaxation|Relax in a Korean bathhouse.|15|4.4|3|Yongsan|1|E|gem
+Kimchi Making Class|Food|Make kimchi with a local cook.|40|4.6|1.5|Jongno|1|A|fam
+## Beijing, China
+Lama Temple|History|Visit a Tibetan Buddhist temple.|4|4.6|1.5|Dongcheng|1|M|
+Jingshan Park|Sightseeing|Climb for views over the Forbidden City.|1|4.7|1|Dongcheng|0|M|gem
+798 Art District|Art|Explore galleries in old factories.|0|4.5|2.5|Chaoyang|1|A|
+Beihai Park|Nature|Walk a lake park with a white pagoda.|2|4.6|2|Xicheng|0|A|fam
+Ming Tombs|History|Visit the tombs of Ming emperors.|10|4.4|3|Changping|1|M|
+Wangfujing Snack Street|Food|Try Beijing street snacks on a busy food street.|10|4.1|1.5|Dongcheng|0|E|
+Houhai Lake Bars|Nightlife|Drink at lakeside bars near the old hutongs.|15|4.4|2|Xicheng|0|E|rom
+Great Wall at Jinshanling|Adventure|Hike a wilder section of the Wall.|40|4.8|8|Jinshanling|0|M|act
+## Shanghai, China
+Jade Buddha Temple|History|See two Buddha statues carved from white jade.|3|4.5|1|Putuo|1|M|
+Tianzifang|Shopping|Browse lane-house shops and cafés.|0|4.4|2|Huangpu|0|A|
+Nanjing Road|Shopping|Walk the famous shopping street.|0|4.4|2|Huangpu|0|E|
+Shanghai Acrobatics Show|Local Culture|Watch the ERA acrobatic show.|40|4.7|1.5|Jing'an|1|E|fam;book
+Power Station of Art|Art|See contemporary art in an old power plant.|0|4.4|2|Huangpu|1|A|
+Suzhou Gardens Day Trip|Nature|Visit classical gardens in Suzhou.|40|4.7|8|Suzhou|0|M|
+Shanghai Disneyland|Family|Spend a day at the theme park and its castle.|90|4.6|9|Pudong|0|M|fam;book
+Century Park Bike Ride|Nature|Cycle in Pudong's largest park.|5|4.5|2|Pudong|0|A|fam
+## Hong Kong, China
+Avenue of Stars|Sightseeing|Walk the harborfront with skyline views.|0|4.5|1|Tsim Sha Tsui|0|E|rom
+Man Mo Temple|History|See giant incense coils in a 19th-century temple.|0|4.5|0.5|Sheung Wan|1|X|
+Lamma Island Hike|Nature|Hike and eat seafood on the island.|5|4.5|5|Lamma Island|0|M|act
+Hong Kong Palace Museum|Museums|See Chinese art treasures from the Palace Museum.|7|4.6|2.5|West Kowloon|1|X|
+Ladies' Market|Shopping|Bargain at the street market.|0|4.1|1.5|Mong Kok|0|E|
+Ocean Park|Family|Visit the marine theme park with rides and pandas.|65|4.5|7|Aberdeen|0|M|fam
+Tai O Fishing Village|Local Culture|See stilt houses on Lantau.|5|4.5|3|Lantau Island|0|A|gem
+Egg Tart and Milk Tea|Food|Try warm egg tarts and milk tea at a cha chaan teng.|5|4.5|0.5|Central|1|X|
+## Singapore, Singapore
+Singapore Botanic Gardens|Nature|See the National Orchid Garden.|5|4.8|2.5|Tanglin|0|M|fam
+Jewel Changi Waterfall|Sightseeing|See the world's tallest indoor waterfall.|0|4.8|1.5|Changi Airport|1|X|fam;icon
+Kampong Glam|Local Culture|Explore Arab Street and the Sultan Mosque.|0|4.6|2|Kampong Glam|0|A|
+Peranakan Museum|Museums|Learn about Peranakan culture, fashion and food.|10|4.6|1.5|Armenian Street|1|A|
+Universal Studios Singapore|Family|Ride movie-themed rides on Sentosa Island.|60|4.6|8|Sentosa|0|M|fam;book
+Southern Ridges Walk|Nature|Walk elevated bridges through forest.|0|4.6|3|Southern Ridges|0|M|act
+Chilli Crab Dinner|Food|Eat Singapore's famous chilli crab by the sea.|60|4.6|1.5|East Coast|1|E|
+Clarke Quay Nightlife|Nightlife|Enjoy riverside bars and restaurants at night.|25|4.4|2.5|Clarke Quay|0|E|
+## Bangkok, Thailand
+Jim Thompson House|Museums|Tour the teak house of the American silk trader.|7|4.6|1.5|Pathum Wan|1|M|gem
+Chinatown Yaowarat|Food|Eat street food on Yaowarat Road.|15|4.6|2|Yaowarat|0|E|
+Lumpini Park|Nature|Walk the park and spot monitor lizards.|0|4.5|1.5|Lumpini|0|M|fam
+Muay Thai Fight Night|Local Culture|Watch Muay Thai boxing at a historic stadium.|50|4.5|3|Rajadamnern|1|E|
+Ayutthaya Day Trip|History|Explore ancient temple ruins.|40|4.7|8|Ayutthaya|0|M|
+Thai Cooking Class|Food|Cook Thai dishes with a market visit.|40|4.8|4|Silom|1|M|fam
+Chao Phraya River Boat|Sightseeing|Ride the river express boat past temples.|1|4.4|1|Chao Phraya River|0|X|fam
+ICONSIAM|Shopping|Shop and eat at the riverside mall with a floating market.|0|4.6|2|Khlong San|1|X|
+## Hanoi, Vietnam
+Vietnam Museum of Ethnology|Museums|Learn about Vietnam's 54 ethnic groups.|2|4.6|2|Cầu Giấy|1|X|fam
+Hoa Lo Prison|History|Visit the prison known as the "Hanoi Hilton".|2|4.5|1.5|Hoàn Kiếm|1|M|
+Egg Coffee Tasting|Food|Try egg coffee at a famous café.|3|4.6|0.5|Old Quarter|1|X|gem
+West Lake Bike Ride|Nature|Cycle around West Lake.|5|4.5|2|Tây Hồ|0|A|
+Ninh Binh Day Trip|Nature|Boat through limestone karsts.|50|4.8|10|Ninh Bình|0|M|act
+One Pillar Pagoda|History|See the small pagoda built on a single pillar.|0|4.2|0.5|Ba Đình|0|M|
+Bia Hoi Corner|Nightlife|Drink fresh beer on tiny stools.|3|4.4|1.5|Old Quarter|0|E|
+Vietnamese Cooking Class|Food|Cook pho, spring rolls and more after a market visit.|35|4.8|3|Old Quarter|1|M|fam
+## Bali, Indonesia
+Tanah Lot Temple|History|See the temple on a sea rock at sunset.|4|4.6|2|Tabanan|0|E|rom;icon
+Ubud Palace and Market|Local Culture|Visit the royal palace and the craft market.|0|4.4|2|Ubud|0|M|
+Nusa Penida Day Trip|Nature|See Kelingking Beach and its T-Rex-shaped cliff.|60|4.6|10|Nusa Penida|0|M|act
+Tukad Cepung Waterfall|Nature|See sunbeams fall into a cave waterfall.|2|4.5|2|Bangli|0|M|gem
+Snorkeling at Amed|Adventure|Snorkel coral reefs and a Japanese shipwreck.|25|4.6|3|Amed|0|M|act
+Balinese Spa Massage|Relaxation|Enjoy a traditional Balinese massage.|25|4.7|1.5|Seminyak|1|A|rom
+Ubud Art Museums|Art|See Balinese painting at the Neka and ARMA museums.|6|4.5|2|Ubud|1|A|
+Jimbaran Seafood Dinner|Food|Eat grilled seafood at tables on the beach.|30|4.4|2|Jimbaran|0|E|rom
+## Dubai, United Arab Emirates
+Dubai Frame|Sightseeing|See old and new Dubai from a giant picture frame.|14|4.5|1|Zabeel Park|1|X|fam
+Al Fahidi Historic District|History|Walk the old quarter of wind-tower houses.|0|4.5|1.5|Bur Dubai|0|M|gem
+Dubai Creek Abra Ride|Sightseeing|Cross the creek on a traditional wooden boat.|1|4.6|0.5|Dubai Creek|0|X|fam
+Ski Dubai|Family|Ski and meet penguins inside a mall.|80|4.5|2|Mall of the Emirates|1|X|fam
+Aquaventure Waterpark|Family|Ride record-breaking water slides at Atlantis.|90|4.6|5|Palm Jumeirah|0|M|fam
+Jumeirah Mosque|History|Join a guided tour open to visitors of all faiths.|10|4.5|1|Jumeirah|1|M|
+Global Village|Shopping|Shop and eat in pavilions from around the world (winter).|7|4.5|3|Dubailand|0|E|fam
+Hot Air Balloon Flight|Adventure|Float over the desert dunes at sunrise.|250|4.8|4|Dubai Desert|0|M|book;rom
+## New Delhi, India
+Akshardham Temple|History|Visit a vast carved temple with a water show.|0|4.8|3|East Delhi|1|M|icon
+Chandni Chowk Rickshaw|Local Culture|Ride a cycle-rickshaw through Old Delhi's bazaars.|5|4.4|1.5|Old Delhi|0|M|
+Jama Masjid|History|Visit one of India's largest mosques and climb a minaret.|4|4.5|1|Old Delhi|0|M|
+National Museum New Delhi|Museums|See 5,000 years of Indian art and artifacts.|7|4.5|2.5|Janpath|1|A|
+Lodhi Garden|Nature|Walk a park among 15th-century tombs.|0|4.6|1.5|Lodhi Road|0|M|gem
+Hauz Khas Village|Nightlife|Enjoy bars and cafés beside a medieval lake.|15|4.4|3|Hauz Khas|0|E|
+Gurudwara Bangla Sahib|Local Culture|Visit the Sikh temple and its free community kitchen.|0|4.8|1|Connaught Place|1|X|
+Agrasen ki Baoli|History|Walk down an ancient stepwell in central Delhi.|0|4.4|0.5|Connaught Place|0|M|
+## Marrakech, Morocco
+Ben Youssef Madrasa|History|See carved cedar, stucco and tiles in a former Islamic school.|5|4.6|1|Medina|1|M|
+Koutoubia Mosque|History|See Marrakech's 12th-century landmark minaret and gardens.|0|4.6|0.5|Medina|0|X|icon
+Saadian Tombs|History|Visit richly decorated 16th-century royal tombs.|7|4.4|1|Kasbah|1|M|
+Le Jardin Secret|Nature|Relax in a restored Islamic garden in the medina.|8|4.6|1|Medina|0|A|gem
+Essaouira Day Trip|Relaxation|Visit a windy port town with ramparts and seafood.|40|4.6|10|Essaouira|0|M|
+Camel Ride in the Palmeraie|Adventure|Ride camels through the palm grove outside town.|30|4.3|2|Palmeraie|0|A|fam
+Rooftop Mint Tea|Food|Sip mint tea on a rooftop over the medina at sunset.|5|4.5|1|Medina|0|E|rom
+Yves Saint Laurent Museum|Museums|See the designer's sketches and gowns.|15|4.4|1|Gueliz|1|A|
+## Cairo, Egypt
+Egyptian Museum Tahrir|Museums|See royal mummies and ancient treasures in the classic museum.|15|4.4|3|Tahrir|1|M|
+Al-Azhar Park|Nature|Walk hilltop gardens with views of Islamic Cairo.|2|4.6|1.5|Islamic Cairo|0|E|
+Sound and Light Show at Giza|Sightseeing|Watch the pyramids and Sphinx lit up at night.|20|4.2|1|Giza|0|E|
+Muizz Street|History|Walk medieval Cairo's street of mosques and madrasas.|0|4.7|2|Islamic Cairo|0|E|gem
+Dahshur Pyramids|History|See the Bent and Red Pyramids with few crowds.|10|4.6|3|Dahshur|0|M|
+Tanoura Dance Show|Local Culture|Watch the spinning Sufi dance at Wekalet El Ghouri.|5|4.6|1.5|Islamic Cairo|1|E|
+Nile Dinner Cruise|Food|Dine on the Nile with music and belly dance.|40|4.3|2|Nile|0|E|rom
+Camel Ride at the Pyramids|Adventure|Ride a camel across the Giza plateau.|30|4.3|1.5|Giza|0|M|fam
+## Cape Town, South Africa
+Lion's Head Hike|Adventure|Hike to the summit for sunset views over the city.|0|4.8|3|Lion's Head|0|E|act;rom
+Zeitz MOCAA|Art|See contemporary African art in a converted grain silo.|15|4.6|2|V&A Waterfront|1|A|
+Chapman's Peak Drive|Sightseeing|Drive a cliffside road above the Atlantic.|5|4.8|2|Chapman's Peak|0|A|
+District Six Museum|History|Learn about apartheid-era forced removals.|5|4.6|1.5|City Centre|1|M|
+Camps Bay Beach|Relaxation|Relax on white sand below the Twelve Apostles.|0|4.7|3|Camps Bay|0|A|fam
+Shark Cage Diving|Adventure|See great white sharks from a cage in Gansbaai.|170|4.6|8|Gansbaai|0|M|book;act
+Two Oceans Aquarium|Family|See sea life from the Atlantic and Indian oceans.|15|4.6|2|V&A Waterfront|1|X|fam
+Neighbourgoods Market|Food|Eat and shop at the Saturday market in the Old Biscuit Mill.|15|4.4|2|Woodstock|1|M|
+## Nairobi, Kenya
+Nairobi National Museum|Museums|Learn Kenya's history, culture and natural history.|10|4.5|2|Museum Hill|1|M|
+Karura Forest|Nature|Walk or bike forest trails to waterfalls and caves.|5|4.7|2.5|Karura|0|M|fam
+Bomas of Kenya|Local Culture|Watch traditional dances and see homesteads of Kenyan communities.|10|4.4|2|Langata|1|A|fam
+Kenyan Coffee Farm Tour|Food|See coffee from bean to cup with a tasting.|40|4.6|3|Kiambu|0|M|
+Hell's Gate Day Trip|Adventure|Bike among zebras and hike a red-rock gorge.|70|4.6|10|Naivasha|0|M|act
+Lake Naivasha Boat Ride|Nature|See hippos and fish eagles on the lake.|30|4.6|2|Naivasha|0|M|fam
+Ngong Hills Hike|Adventure|Hike the ridge above the Rift Valley.|20|4.6|5|Ngong|0|M|act
+Carnivore Restaurant|Food|Eat meats grilled over charcoal and carved at the table.|40|4.3|2|Langata|1|E|
+## Sydney, Australia
+Royal Botanic Garden Sydney|Nature|Walk harbor-side gardens to Mrs Macquarie's Chair.|0|4.8|2|CBD|0|M|fam
+Art Gallery of New South Wales|Art|See Australian, Aboriginal and Asian art for free.|0|4.6|2|The Domain|1|A|
+Darling Harbour|Family|Explore the waterfront, playgrounds and restaurants.|0|4.5|2.5|Darling Harbour|0|E|fam
+Watsons Bay Fish and Chips|Food|Ferry over and eat fish and chips by the beach.|20|4.6|2|Watsons Bay|0|A|
+Australian Museum|Museums|See dinosaurs, minerals and First Nations collections.|0|4.6|2|CBD|1|X|fam
+Cockatoo Island|History|Explore a former convict prison and shipyard.|0|4.5|3|Sydney Harbour|0|A|gem
+Surf Lesson at Bondi|Adventure|Learn to surf at Australia's most famous beach.|80|4.6|2|Bondi|0|M|act
+Vivid Sydney Lights (Winter)|Sightseeing|See the harbor lit up during the May–June light festival.|0|4.7|2|Circular Quay|0|E|rom
+## Melbourne, Australia
+State Library Victoria|Architecture|See the domed reading room.|0|4.8|1|CBD|1|X|gem
+St Kilda Beach and Pier|Relaxation|See little penguins at dusk.|0|4.4|2|St Kilda|0|E|fam
+Yarra Valley Wine Day Trip|Food|Taste cool-climate wines at wineries outside the city.|130|4.7|8|Yarra Valley|0|M|book
+Eureka Skydeck|Sightseeing|See the city from a glass box on the 88th floor.|30|4.6|1|Southbank|1|E|
+Fitzroy Gardens|Nature|Walk elm-lined paths to Cook's Cottage.|0|4.6|1.5|East Melbourne|0|M|fam
+Brighton Bathing Boxes|Sightseeing|Photograph the row of colorful beach huts.|0|4.4|1|Brighton|0|A|
+Melbourne Museum|Museums|See natural science, First Peoples galleries and a forest gallery.|15|4.6|2.5|Carlton|1|X|fam
+Degraves Street Café Breakfast|Food|Have coffee and breakfast in a busy laneway.|20|4.5|1|CBD|0|M|
+## Auckland, New Zealand
+Waitomo Glowworm Caves|Nature|Float by boat under thousands of glowworms.|60|4.7|8|Waitomo|1|M|fam;book
+Auckland Domain Wintergardens|Nature|See tropical and temperate plants in Victorian glasshouses.|0|4.6|1|Auckland Domain|1|M|
+Waitakere Ranges|Nature|Hike rainforest trails to waterfalls on the west coast.|0|4.7|4|Waitakere|0|M|act
+Devonport Ferry|Sightseeing|Ferry to a seaside village and climb Mount Victoria.|7|4.6|3|Devonport|0|A|fam
+Ponsonby Road Dining|Food|Eat and drink along Auckland's trendiest street.|30|4.5|2|Ponsonby|0|E|
+Kelly Tarlton's Aquarium|Family|See sharks and Antarctic penguins.|35|4.4|2|Orakei|1|X|fam
+Muriwai Gannet Colony|Nature|Watch thousands of nesting gannets on the cliffs.|0|4.7|3|Muriwai|0|A|gem
+Auckland Art Gallery|Art|See New Zealand and Māori art for free.|0|4.5|1.5|CBD|1|A|
+## Queenstown, New Zealand
+Glenorchy Drive|Sightseeing|Drive the scenic lake road to Glenorchy.|0|4.8|3|Glenorchy|0|M|
+Onsen Hot Pools|Relaxation|Soak in a private hot tub above the Shotover canyon.|60|4.7|1.5|Arthurs Point|1|E|rom;book
+Tandem Skydive|Adventure|Jump from 15,000 feet over the mountains.|300|4.9|3|Queenstown|0|M|act;book
+Wanaka Day Trip|Nature|See the famous lake tree and Mount Aspiring views.|30|4.7|8|Wanaka|0|M|
+Queenstown Gardens|Nature|Walk the peninsula park by Lake Wakatipu.|0|4.6|1|Queenstown|0|A|fam
+Gibbston Valley Wine Tour|Food|Taste Central Otago Pinot Noir in wine caves.|50|4.7|4|Gibbston|0|A|
+Tandem Paragliding|Adventure|Fly over Queenstown from Coronet Peak.|180|4.8|1.5|Coronet Peak|0|M|act
+Kiwi Birdlife Park|Family|See kiwi birds and native wildlife up close.|40|4.4|1.5|Queenstown|0|X|fam

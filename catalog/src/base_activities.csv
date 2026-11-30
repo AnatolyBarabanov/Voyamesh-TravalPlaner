@@ -1,0 +1,578 @@
+destination,name,category,description,cost,rating,duration_hours,location,indoor,featured
+"Rome, Italy",Colosseum Guided Tour,History,Explore the Colosseum and learn about ancient Roman history.,80,4.8,2.5,Colosseum,0,1
+"Rome, Italy",Vatican Museums,Art,Visit the Vatican Museums and see major works of art and history.,60,4.9,3,Vatican City,1,1
+"Rome, Italy",Trastevere Food Tour,Food,Explore Trastevere while trying a variety of local Roman food.,95,4.8,3,Trastevere,0,1
+"Rome, Italy",Pantheon Visit,Architecture,Visit one of Rome's best-known ancient buildings.,20,4.7,1.5,Pantheon,1,1
+"Rome, Italy",Villa Borghese Gardens,Nature,Spend time walking and relaxing in one of Rome's major parks.,0,4.6,2,Villa Borghese,0,1
+"Rome, Italy",Roman Cooking Class,Food,Learn how to prepare traditional Roman dishes.,90,4.6,3,Central Rome,1,0
+"Rome, Italy",Trevi Fountain Walk,Local Culture,Walk through central Rome and visit the Trevi Fountain.,0,4.7,1,Trevi Fountain,0,1
+"Rome, Italy",Borghese Gallery,Art,Explore paintings and sculptures in the Borghese Gallery.,35,4.8,2,Villa Borghese,1,0
+"Rome, Italy",Campo de' Fiori Market,Shopping,Explore a traditional market in central Rome.,0,4.6,1.5,Campo de' Fiori,0,0
+"Rome, Italy",Roman Forum and Palatine Hill,History,Explore important archaeological sites from ancient Rome.,25,4.8,3,Roman Forum,0,1
+"Rome, Italy",Piazza Navona Evening Walk,Local Culture,Enjoy an evening walk around Piazza Navona and nearby streets.,0,4.7,1.5,Piazza Navona,0,0
+"Rome, Italy",Rome Night Walking Tour,Nightlife,See central Rome after dark on a guided walking tour.,45,4.5,2,Central Rome,0,0
+"Rome, Italy",Roman Forum,History,Walk through the ruins of ancient Rome.,20,4.7,2,Roman Forum,0,1
+"Rome, Italy",Villa Borghese,Nature,Relax and walk through one of Rome's largest parks.,0,4.6,2,Villa Borghese,0,0
+"Rome, Italy",Pasta Making Class,Food,Learn how to prepare traditional Italian pasta.,65,4.9,3,Central Rome,1,1
+"Rome, Italy",Spanish Steps Walk,Sightseeing,Walk through the Spanish Steps area and nearby streets.,0,4.6,1,Spanish Steps,0,0
+"Rome, Italy",Capitoline Museums,Art,Explore Roman history and art at the Capitoline Museums.,18,4.7,2,Capitoline Hill,1,0
+"Florence, Italy",Uffizi Gallery,Art,"Renaissance masterpieces by Botticelli, Leonardo and Michelangelo.",30,4.8,3,Piazzale degli Uffizi,1,1
+"Florence, Italy",Florence Cathedral and Dome Climb,Architecture,Climb Brunelleschi's dome for views over the red rooftops.,35,4.8,2,Piazza del Duomo,0,1
+"Florence, Italy",Accademia Gallery,Art,See Michelangelo's David up close.,20,4.6,1.5,Via Ricasoli,1,0
+"Florence, Italy",Ponte Vecchio Walk,Sightseeing,Cross the medieval bridge lined with goldsmith shops.,0,4.6,1,Ponte Vecchio,0,0
+"Florence, Italy",Tuscan Wine Tasting,Food,Half-day trip to family vineyards in the Chianti hills.,75,4.8,4,Chianti Hills,0,1
+"Florence, Italy",Mercato Centrale Food Hall,Food,"Taste fresh pasta, lampredotto and local cheeses.",20,4.5,1.5,San Lorenzo,1,0
+"Florence, Italy",Boboli Gardens,Nature,Formal Renaissance gardens with sculptures and city views.,12,4.5,2,Pitti Palace,0,0
+"Florence, Italy",Piazzale Michelangelo Sunset,Sightseeing,The classic panoramic view of Florence at sunset.,0,4.8,1,Oltrarno,0,0
+"Venice, Italy",St. Mark's Basilica,Architecture,Golden mosaics inside Venice's most famous church.,5,4.7,1.5,Piazza San Marco,1,1
+"Venice, Italy",Doge's Palace,History,Gothic palace of the Venetian Republic and the Bridge of Sighs.,35,4.7,2.5,Piazza San Marco,1,1
+"Venice, Italy",Gondola Ride,Local Culture,A classic 30-minute gondola ride through quiet canals.,90,4.5,0.5,Grand Canal,0,1
+"Venice, Italy",Murano and Burano Islands,Sightseeing,Glassblowing on Murano and colorful houses on Burano.,30,4.6,5,Venetian Lagoon,0,0
+"Venice, Italy",Rialto Market,Food,Morning fish and produce market by the Rialto Bridge.,0,4.4,1,Rialto,0,0
+"Venice, Italy",Cicchetti Bar Crawl,Food,Small Venetian bar snacks with a local guide.,45,4.7,2.5,Cannaregio,1,0
+"Venice, Italy",Peggy Guggenheim Collection,Museums,Modern art in a palazzo on the Grand Canal.,22,4.6,2,Dorsoduro,1,0
+"Venice, Italy",Teatro La Fenice Tour,History,Tour of Venice's historic opera house.,14,4.5,1,San Marco,1,0
+"Milan, Italy",The Last Supper,Art,Leonardo da Vinci's mural; book well in advance.,20,4.7,0.5,Santa Maria delle Grazie,1,1
+"Milan, Italy",Duomo di Milano Rooftops,Architecture,Walk among the spires on the cathedral roof.,25,4.8,2,Piazza del Duomo,0,1
+"Milan, Italy",Galleria Vittorio Emanuele II,Shopping,Glass-roofed 19th-century shopping arcade.,0,4.6,1,Piazza del Duomo,1,0
+"Milan, Italy",Sforza Castle,History,Renaissance castle with museums and Michelangelo's last work.,10,4.5,2,Piazza Castello,0,0
+"Milan, Italy",Navigli Aperitivo,Nightlife,Evening drinks and snacks along the canals.,20,4.5,2,Navigli,0,0
+"Milan, Italy",Brera Art Gallery,Museums,Italian paintings in the Brera district.,15,4.6,2,Brera,1,0
+"Milan, Italy",Risotto Cooking Class,Food,Learn Milanese saffron risotto.,80,4.8,3,Central Milan,1,0
+"Milan, Italy",La Scala Museum,History,Museum of the world-famous opera house.,12,4.5,1,Piazza della Scala,1,0
+"Paris, France",Louvre Museum,Museums,The Mona Lisa and one of the largest art collections in the world.,25,4.7,3,1st Arrondissement,1,1
+"Paris, France",Eiffel Tower Summit,Sightseeing,Ride to the top of the Eiffel Tower.,40,4.7,2,Champ de Mars,0,1
+"Paris, France",Musée d'Orsay,Art,Impressionist masterpieces in a former railway station.,18,4.8,2.5,7th Arrondissement,1,1
+"Paris, France",Seine River Cruise,Sightseeing,One-hour boat ride past the city's landmarks.,20,4.5,1,Port de la Bourdonnais,0,0
+"Paris, France",Montmartre Walking Tour,Local Culture,"Artists' hill, Sacré-Cœur and village streets.",20,4.7,2,Montmartre,0,0
+"Paris, France",Pastry and Bakery Tour,Food,"Croissants, macarons and cheese with a local guide.",90,4.8,3,Le Marais,0,0
+"Paris, France",Palace of Versailles,History,Hall of Mirrors and royal gardens outside Paris.,35,4.6,5,Versailles,1,0
+"Paris, France",Luxembourg Gardens,Nature,Classic Parisian park with fountains and chairs.,0,4.7,1.5,6th Arrondissement,0,0
+"Nice, France",Promenade des Anglais,Sightseeing,Seaside walk along the Bay of Angels.,0,4.7,1.5,Seafront,0,1
+"Nice, France",Castle Hill Viewpoint,Nature,Gardens and a waterfall above the old town.,0,4.7,1.5,Colline du Château,0,1
+"Nice, France",Cours Saleya Market,Food,Flower and produce market in Vieux Nice.,0,4.5,1,Old Town,0,0
+"Nice, France",Matisse Museum,Art,Works by Henri Matisse in a Genoese villa.,12,4.4,1.5,Cimiez,1,0
+"Nice, France",Day Trip to Monaco,Sightseeing,"Monte Carlo, the palace and the harbor.",60,4.6,6,Monaco,0,0
+"Nice, France",Socca Tasting Tour,Food,Chickpea pancakes and Niçoise specialties.,50,4.7,2.5,Old Town,0,0
+"Nice, France",Beach Club Afternoon,Relaxation,"Lounger, umbrella and Mediterranean swims.",35,4.3,3,Seafront,0,0
+"Nice, France",Èze Village and Perfume Workshop,Local Culture,Hilltop village and a fragrance-making class.,70,4.7,4,Èze,1,0
+"Barcelona, Spain",Sagrada Família,Architecture,Gaudí's unfinished basilica with stained-glass light.,35,4.8,2,Eixample,1,1
+"Barcelona, Spain",Park Güell,Architecture,Mosaic terraces and views over the city.,12,4.5,2,Gràcia,0,1
+"Barcelona, Spain",Gothic Quarter Walk,History,Narrow medieval streets and the cathedral.,20,4.6,2,Barri Gòtic,0,0
+"Barcelona, Spain",La Boqueria Market,Food,"Fresh juices, jamón and tapas counters.",0,4.5,1,La Rambla,1,0
+"Barcelona, Spain",Tapas and Wine Evening,Food,Classic tapas bars with a local host.,80,4.8,3,El Born,1,1
+"Barcelona, Spain",Casa Batlló,Architecture,Gaudí's colorful house with an augmented-reality tour.,35,4.7,1.5,Passeig de Gràcia,1,0
+"Barcelona, Spain",Picasso Museum,Museums,Early works of Pablo Picasso.,15,4.5,2,El Born,1,0
+"Barcelona, Spain",Barceloneta Beach,Relaxation,City beach with seafood restaurants nearby.,0,4.4,3,Barceloneta,0,0
+"Madrid, Spain",Prado Museum,Art,"Velázquez, Goya and El Greco.",17,4.8,3,Paseo del Prado,1,1
+"Madrid, Spain",Royal Palace of Madrid,History,One of Europe's largest royal palaces.,16,4.7,2,Plaza de Oriente,1,1
+"Madrid, Spain",Retiro Park,Nature,"Rowboats, gardens and the Crystal Palace.",0,4.8,2,Retiro,0,0
+"Madrid, Spain",Reina Sofía Museum,Art,"Modern art, including Picasso's Guernica.",14,4.6,2,Atocha,1,0
+"Madrid, Spain",San Miguel Market,Food,Tapas stalls in an iron-and-glass market hall.,15,4.4,1,Plaza Mayor,1,0
+"Madrid, Spain",Flamenco Show,Nightlife,Live flamenco in an intimate tablao.,40,4.7,1.5,Central Madrid,1,1
+"Madrid, Spain",Churros at San Ginés,Food,Churros with thick hot chocolate.,6,4.5,0.5,Sol,1,0
+"Madrid, Spain",Santiago Bernabéu Stadium Tour,Family,Behind the scenes at Real Madrid's stadium.,30,4.6,2,Chamartín,1,0
+"Seville, Spain",Real Alcázar,History,Moorish palace and gardens.,17,4.8,2.5,Santa Cruz,0,1
+"Seville, Spain",Seville Cathedral and Giralda,Architecture,Gothic cathedral and its bell tower.,15,4.7,2,Avenida de la Constitución,1,1
+"Seville, Spain",Plaza de España,Architecture,Grand plaza with tiled alcoves for each province.,0,4.9,1,Parque de María Luisa,0,0
+"Seville, Spain",Flamenco Dance Museum Show,Nightlife,Flamenco performance with a small museum.,30,4.6,1.5,Santa Cruz,1,0
+"Seville, Spain",Tapas in Triana,Food,Tapas tour across the river in Triana.,50,4.7,2.5,Triana,0,0
+"Seville, Spain",Metropol Parasol,Sightseeing,Walk on top of the giant wooden structure.,15,4.4,1,La Encarnación,0,0
+"Seville, Spain",Guadalquivir River Cruise,Sightseeing,One-hour river cruise.,20,4.3,1,Torre del Oro,0,0
+"Seville, Spain",Arab Baths Spa,Relaxation,Traditional hammam in a historic building.,45,4.7,1.5,Santa Cruz,1,0
+"Lisbon, Portugal",Belém Tower and Jerónimos Monastery,History,Two landmarks of Portugal's Age of Discovery.,20,4.6,3,Belém,0,1
+"Lisbon, Portugal",Tram 28 Ride,Sightseeing,The classic yellow tram through old neighborhoods.,3,4.3,1,Alfama,0,0
+"Lisbon, Portugal",Alfama Fado Night,Nightlife,Dinner with live fado music.,45,4.7,2.5,Alfama,1,1
+"Lisbon, Portugal",Pastéis de Belém Tasting,Food,The original custard tarts.,5,4.6,0.5,Belém,1,0
+"Lisbon, Portugal",Sintra Palaces Day Trip,History,Pena Palace and the romantic hills of Sintra.,70,4.7,7,Sintra,0,1
+"Lisbon, Portugal",São Jorge Castle,History,Hilltop castle with city views.,15,4.5,1.5,Castelo,0,0
+"Lisbon, Portugal",Time Out Market,Food,Food hall with stalls from top local chefs.,20,4.4,1.5,Cais do Sodré,1,0
+"Lisbon, Portugal",LX Factory,Shopping,Design shops and cafés in an old factory.,0,4.5,2,Alcântara,0,0
+"Porto, Portugal",Port Wine Cellar Tour,Food,Cellar visit with port tastings.,25,4.7,1.5,Vila Nova de Gaia,1,1
+"Porto, Portugal",Livraria Lello,Architecture,Ornate neo-Gothic bookshop.,10,4.3,0.5,Baixa,1,0
+"Porto, Portugal",Ribeira District Walk,Sightseeing,Riverside houses and the Dom Luís I Bridge.,0,4.7,1.5,Ribeira,0,1
+"Porto, Portugal",Douro Valley Wine Day Trip,Food,"Terraced vineyards, tastings and a river cruise.",110,4.8,9,Douro Valley,0,0
+"Porto, Portugal",Clérigos Tower,Architecture,Baroque tower with views over Porto.,10,4.5,1,Clérigos,0,0
+"Porto, Portugal",Six Bridges River Cruise,Sightseeing,Cruise under Porto's six bridges.,18,4.4,1,Ribeira,0,0
+"Porto, Portugal",Francesinha Food Tour,Food,Porto's famous sandwich and other local dishes.,60,4.7,3,Downtown,0,0
+"Porto, Portugal",Serralves Museum and Park,Art,Contemporary art and large gardens.,20,4.6,2.5,Boavista,0,0
+"London, United Kingdom",British Museum,Museums,World history from the Rosetta Stone to Egyptian mummies.,0,4.8,3,Bloomsbury,1,1
+"London, United Kingdom",Tower of London,History,"Crown Jewels and nearly 1,000 years of history.",40,4.7,3,Tower Hill,0,1
+"London, United Kingdom",West End Musical,Nightlife,An evening at a London theatre show.,85,4.8,3,West End,1,1
+"London, United Kingdom",Borough Market,Food,Street food and local produce.,20,4.6,1.5,Southwark,0,0
+"London, United Kingdom",London Eye,Sightseeing,Observation wheel over the Thames.,40,4.4,1,South Bank,1,0
+"London, United Kingdom",Westminster Walk,Sightseeing,"Big Ben, Parliament and Westminster Abbey from outside.",0,4.7,2,Westminster,0,0
+"London, United Kingdom",Natural History Museum,Family,Dinosaurs and a blue whale skeleton.,0,4.7,2.5,South Kensington,1,0
+"London, United Kingdom",Afternoon Tea,Food,"Sandwiches, scones and cakes.",65,4.6,1.5,Mayfair,1,0
+"Edinburgh, United Kingdom",Edinburgh Castle,History,Fortress above the city with the Crown Jewels of Scotland.,25,4.7,2.5,Castle Rock,0,1
+"Edinburgh, United Kingdom",Royal Mile Walk,Sightseeing,From the castle to Holyrood Palace.,0,4.6,1.5,Old Town,0,0
+"Edinburgh, United Kingdom",Arthur's Seat Hike,Nature,Climb an ancient volcano in the city.,0,4.8,2.5,Holyrood Park,0,1
+"Edinburgh, United Kingdom",Scotch Whisky Experience,Food,Whisky tasting and the story of Scotch.,30,4.5,1.5,Castlehill,1,0
+"Edinburgh, United Kingdom",Underground Vaults Ghost Tour,Nightlife,Evening tour of the hidden vaults.,20,4.5,1.5,South Bridge,1,0
+"Edinburgh, United Kingdom",National Museum of Scotland,Museums,"Scottish history, science and design.",0,4.7,2,Chambers Street,1,0
+"Edinburgh, United Kingdom",Highlands Day Trip,Adventure,"Glencoe, Loch Ness and highland scenery.",75,4.8,11,Scottish Highlands,0,0
+"Edinburgh, United Kingdom",Dean Village Stroll,Sightseeing,Riverside village inside the city.,0,4.6,1,Dean Village,0,0
+"Dublin, Ireland",Guinness Storehouse,Food,The story of Guinness and a pint at the Gravity Bar.,30,4.6,2,St. James's Gate,1,1
+"Dublin, Ireland",Trinity College and Book of Kells,History,Medieval manuscript and the Long Room library.,25,4.4,1.5,College Green,1,1
+"Dublin, Ireland",Temple Bar Live Music,Nightlife,Traditional Irish music in lively pubs.,10,4.4,2,Temple Bar,1,0
+"Dublin, Ireland",Kilmainham Gaol,History,Former prison tied to Irish independence.,10,4.8,1.5,Kilmainham,1,0
+"Dublin, Ireland",Cliffs of Moher Day Trip,Nature,Atlantic cliffs on Ireland's west coast.,70,4.7,12,County Clare,0,1
+"Dublin, Ireland",Howth Cliff Walk,Nature,Coastal hike near Dublin.,5,4.8,3,Howth,0,0
+"Dublin, Ireland",Irish Whiskey Museum,Food,Whiskey history and a tasting.,25,4.6,1.5,Grafton Street,1,0
+"Dublin, Ireland",St. Stephen's Green,Nature,Victorian park in the city center.,0,4.6,1,City Centre,0,0
+"Amsterdam, Netherlands",Rijksmuseum,Art,Rembrandt's Night Watch and Dutch Golden Age art.,25,4.8,3,Museumplein,1,1
+"Amsterdam, Netherlands",Van Gogh Museum,Art,The largest Van Gogh collection in the world.,22,4.7,2,Museumplein,1,1
+"Amsterdam, Netherlands",Anne Frank House,History,The hiding place of Anne Frank.,16,4.6,1.5,Jordaan,1,1
+"Amsterdam, Netherlands",Canal Cruise,Sightseeing,One-hour boat tour of the UNESCO canal ring.,20,4.5,1,Canal Ring,0,0
+"Amsterdam, Netherlands",Bike Tour of the City,Adventure,"See the city the Dutch way, by bike.",35,4.7,3,Centraal,0,0
+"Amsterdam, Netherlands",Albert Cuyp Market,Food,"Stroopwafels, herring and street food.",10,4.4,1.5,De Pijp,0,0
+"Amsterdam, Netherlands",Vondelpark,Nature,Amsterdam's best-known city park.,0,4.7,1.5,Oud-West,0,0
+"Amsterdam, Netherlands",Zaanse Schans Windmills,Local Culture,Historic windmills and wooden houses.,20,4.5,4,Zaandam,0,0
+"Berlin, Germany",Reichstag Dome,Architecture,Glass dome on top of the German parliament.,0,4.7,1,Platz der Republik,1,1
+"Berlin, Germany",East Side Gallery,Art,Murals on the longest surviving part of the Berlin Wall.,0,4.6,1,Friedrichshain,0,1
+"Berlin, Germany",Museum Island,Museums,Five world-class museums on one island.,25,4.7,4,Mitte,1,0
+"Berlin, Germany",Berlin Wall Memorial,History,Preserved section of the Wall and watchtower.,0,4.7,1.5,Bernauer Straße,0,0
+"Berlin, Germany",Brandenburg Gate,Sightseeing,Berlin's most famous landmark.,0,4.7,0.5,Pariser Platz,0,0
+"Berlin, Germany",Street Food at Markthalle Neun,Food,Thursday street food in a historic market hall.,20,4.5,1.5,Kreuzberg,1,0
+"Berlin, Germany",Tiergarten Park,Nature,Large central park for walks and biking.,0,4.6,2,Tiergarten,0,0
+"Berlin, Germany",Jewish Museum Berlin,History,Jewish history in Germany in a striking building.,10,4.6,2.5,Kreuzberg,1,0
+"Munich, Germany",Marienplatz and Glockenspiel,Sightseeing,The town hall's famous mechanical clock show.,0,4.6,1,Altstadt,0,1
+"Munich, Germany",Hofbräuhaus,Food,Historic beer hall with Bavarian food.,30,4.4,2,Altstadt,1,0
+"Munich, Germany",Neuschwanstein Castle Day Trip,History,The fairy-tale castle in the Alps.,80,4.6,10,Schwangau,0,1
+"Munich, Germany",English Garden,Nature,Huge park with river surfers and beer gardens.,0,4.7,2,Schwabing,0,0
+"Munich, Germany",Viktualienmarkt,Food,Daily food market with Bavarian specialties.,10,4.6,1,Altstadt,0,0
+"Munich, Germany",Deutsches Museum,Family,Science and technology museum.,18,4.7,3,Museumsinsel,1,0
+"Munich, Germany",Nymphenburg Palace,History,Baroque summer palace and gardens.,17,4.6,2,Nymphenburg,1,0
+"Munich, Germany",BMW Welt and Museum,Museums,Cars and design from BMW.,12,4.6,2,Olympiapark,1,0
+"Prague, Czech Republic",Prague Castle,History,Huge castle complex with St. Vitus Cathedral.,20,4.6,3,Hradčany,0,1
+"Prague, Czech Republic",Charles Bridge at Sunrise,Sightseeing,Statue-lined medieval bridge without the crowds.,0,4.8,1,Old Town,0,1
+"Prague, Czech Republic",Old Town Square and Astronomical Clock,History,The famous medieval clock and colorful square.,0,4.7,1,Staré Město,0,0
+"Prague, Czech Republic",Czech Beer Tasting,Food,Tasting of Czech beers with a local guide.,35,4.7,2,Old Town,1,0
+"Prague, Czech Republic",Jewish Quarter,History,Historic synagogues and the old cemetery.,20,4.6,2,Josefov,1,0
+"Prague, Czech Republic",Vltava River Dinner Cruise,Nightlife,Dinner with views of the lit-up city.,50,4.3,2.5,Vltava River,1,0
+"Prague, Czech Republic",Petřín Hill,Nature,"Gardens, a funicular and a mini Eiffel Tower.",5,4.6,2,Malá Strana,0,0
+"Prague, Czech Republic",Black Light Theatre,Family,Prague's unique illusion theatre.,30,4.4,1.5,Old Town,1,0
+"Vienna, Austria",Schönbrunn Palace,History,Habsburg summer palace and gardens.,30,4.7,3,Hietzing,1,1
+"Vienna, Austria",Vienna State Opera Performance,Nightlife,An evening at one of the world's great opera houses.,60,4.8,3,Innere Stadt,1,1
+"Vienna, Austria",St. Stephen's Cathedral,Architecture,Gothic cathedral with a colorful tiled roof.,8,4.7,1,Stephansplatz,1,0
+"Vienna, Austria",Belvedere and The Kiss,Art,Klimt's The Kiss in a Baroque palace.,20,4.7,2,Landstraße,1,0
+"Vienna, Austria",Coffee House and Sachertorte,Food,Traditional Viennese café culture.,15,4.5,1,Innere Stadt,1,0
+"Vienna, Austria",Naschmarkt,Food,Vienna's biggest market.,10,4.4,1.5,Wieden,0,0
+"Vienna, Austria",Prater and Giant Ferris Wheel,Family,Amusement park with the historic wheel.,15,4.4,2,Leopoldstadt,0,0
+"Vienna, Austria",Hofburg and Sisi Museum,History,The imperial apartments of Empress Elisabeth.,20,4.5,2,Innere Stadt,1,0
+"Budapest, Hungary",Széchenyi Thermal Baths,Relaxation,Outdoor thermal pools in a grand bathhouse.,30,4.5,3,City Park,0,1
+"Budapest, Hungary",Hungarian Parliament Building,Architecture,Tour of the Gothic Revival parliament.,35,4.8,1,Lipótváros,1,1
+"Budapest, Hungary",Buda Castle and Fisherman's Bastion,History,Towers with views over the Danube.,5,4.7,2.5,Castle Hill,0,0
+"Budapest, Hungary",Danube Evening Cruise,Sightseeing,See the bridges and parliament lit up at night.,20,4.6,1,Danube,0,0
+"Budapest, Hungary",Ruin Bar Tour,Nightlife,Bars inside old abandoned buildings.,30,4.6,3,Jewish Quarter,1,0
+"Budapest, Hungary",Great Market Hall,Food,"Paprika, lángos and Hungarian produce.",0,4.5,1.5,Fővám tér,1,0
+"Budapest, Hungary",House of Terror,History,Museum on Hungary's 20th-century regimes.,15,4.5,2,Andrássy út,1,0
+"Budapest, Hungary",Gellért Hill Hike,Nature,Short hike to the Citadel viewpoint.,0,4.7,1.5,Gellért Hill,0,0
+"Athens, Greece",Acropolis and Parthenon,History,Ancient temples above the city.,30,4.8,3,Acropolis,0,1
+"Athens, Greece",Acropolis Museum,Museums,Sculptures from the Acropolis in a modern museum.,20,4.8,2,Makrygianni,1,1
+"Athens, Greece",Plaka Neighborhood Walk,Sightseeing,Old streets below the Acropolis.,0,4.6,1.5,Plaka,0,0
+"Athens, Greece",Greek Food Tour,Food,"Olive oil, loukoumades and meze.",65,4.8,3.5,Central Market,0,0
+"Athens, Greece",Ancient Agora,History,The heart of ancient Athenian life.,20,4.7,2,Monastiraki,0,0
+"Athens, Greece",Cape Sounion Sunset,Nature,Temple of Poseidon over the Aegean Sea.,60,4.7,5,Sounion,0,0
+"Athens, Greece",National Archaeological Museum,Museums,One of the richest collections of Greek antiquities.,14,4.7,2.5,Exarcheia,1,0
+"Athens, Greece",Lycabettus Hill,Nature,Highest viewpoint in the city.,10,4.7,1.5,Kolonaki,0,0
+"Santorini, Greece",Oia Sunset,Sightseeing,The famous sunset over whitewashed houses.,0,4.8,1.5,Oia,0,1
+"Santorini, Greece",Caldera Catamaran Cruise,Adventure,"Sail the caldera, swim at hot springs, dinner on board.",130,4.8,5,Ammoudi Bay,0,1
+"Santorini, Greece",Fira to Oia Hike,Nature,Cliff-top trail with caldera views.,0,4.8,3.5,Fira,0,0
+"Santorini, Greece",Santorini Wine Tasting,Food,Volcanic wines from local wineries.,60,4.7,3,Pyrgos,0,0
+"Santorini, Greece",Akrotiri Archaeological Site,History,Bronze Age town preserved under volcanic ash.,14,4.5,1.5,Akrotiri,1,0
+"Santorini, Greece",Red Beach,Relaxation,Beach under red volcanic cliffs.,0,4.3,2,Akrotiri,0,0
+"Santorini, Greece",Pyrgos Village,Local Culture,Quiet hilltop village with a castle.,0,4.7,1.5,Pyrgos,0,0
+"Santorini, Greece",Greek Cooking Class,Food,Cook traditional Santorini dishes.,90,4.9,3.5,Megalochori,1,0
+"Istanbul, Turkey",Hagia Sophia,History,Byzantine church and Ottoman mosque.,30,4.8,1.5,Sultanahmet,1,1
+"Istanbul, Turkey",Blue Mosque,Architecture,Six minarets and blue İznik tiles.,0,4.7,1,Sultanahmet,1,0
+"Istanbul, Turkey",Topkapı Palace,History,Palace of the Ottoman sultans.,45,4.6,3,Sultanahmet,1,1
+"Istanbul, Turkey",Grand Bazaar,Shopping,One of the oldest covered markets in the world.,0,4.4,2,Beyazıt,1,0
+"Istanbul, Turkey",Bosphorus Cruise,Sightseeing,Cruise between Europe and Asia.,20,4.6,2,Eminönü,0,0
+"Istanbul, Turkey",Turkish Bath (Hammam),Relaxation,Traditional scrub and steam bath.,60,4.6,1.5,Cağaloğlu,1,0
+"Istanbul, Turkey",Kadıköy Food Tour,Food,"Meze, kebab and baklava on the Asian side.",70,4.8,4,Kadıköy,0,0
+"Istanbul, Turkey",Basilica Cistern,History,Underground Byzantine water reservoir.,20,4.6,1,Sultanahmet,1,0
+"Copenhagen, Denmark",Nyhavn Canal,Sightseeing,Colorful harborfront houses.,0,4.7,1,Nyhavn,0,1
+"Copenhagen, Denmark",Tivoli Gardens,Family,Historic amusement park and gardens.,25,4.6,3,Vesterbro,0,1
+"Copenhagen, Denmark",Canal Boat Tour,Sightseeing,See the city from the harbor.,18,4.5,1,Nyhavn,0,0
+"Copenhagen, Denmark",Rosenborg Castle,History,Renaissance castle with the Danish crown jewels.,18,4.6,1.5,Indre By,1,0
+"Copenhagen, Denmark",Smørrebrød Lunch,Food,Danish open-faced sandwiches.,30,4.6,1.5,Indre By,1,0
+"Copenhagen, Denmark",Christiania,Local Culture,Alternative car-free neighborhood.,0,4.2,1.5,Christianshavn,0,0
+"Copenhagen, Denmark",Louisiana Museum of Modern Art,Art,Modern art on the coast north of the city.,20,4.8,3,Humlebæk,1,0
+"Copenhagen, Denmark",Bike the City,Adventure,Guided bike tour of Copenhagen.,30,4.7,3,City Centre,0,0
+"Stockholm, Sweden",Vasa Museum,Museums,A 17th-century warship raised from the harbor.,20,4.8,2,Djurgården,1,1
+"Stockholm, Sweden",Gamla Stan Walk,History,Medieval old town streets.,0,4.7,1.5,Gamla Stan,0,1
+"Stockholm, Sweden",ABBA The Museum,Family,Interactive museum about ABBA.,30,4.5,1.5,Djurgården,1,0
+"Stockholm, Sweden",Archipelago Boat Trip,Nature,Cruise among thousands of islands.,40,4.7,4,Strömkajen,0,0
+"Stockholm, Sweden",Fika at a Local Café,Food,"Coffee and cinnamon buns, Swedish style.",10,4.6,1,Södermalm,1,0
+"Stockholm, Sweden",Skansen Open-Air Museum,Local Culture,Historic Swedish houses and Nordic animals.,20,4.5,3,Djurgården,0,0
+"Stockholm, Sweden",Royal Palace,History,Official residence of the Swedish king.,17,4.5,1.5,Gamla Stan,1,0
+"Stockholm, Sweden",Fotografiska,Art,Photography museum with a view.,20,4.6,1.5,Södermalm,1,0
+"Reykjavik, Iceland",Golden Circle Tour,Nature,"Geysers, Gullfoss waterfall and the rift valley.",80,4.7,8,Þingvellir,0,1
+"Reykjavik, Iceland",Blue Lagoon,Relaxation,Geothermal spa in a lava field.,80,4.4,3,Grindavík,0,1
+"Reykjavik, Iceland",Northern Lights Tour,Adventure,Evening hunt for the aurora (September–April).,70,4.4,4,Outside Reykjavik,0,1
+"Reykjavik, Iceland",Hallgrímskirkja Tower,Architecture,Church tower with city views.,10,4.6,1,Skólavörðuholt,1,0
+"Reykjavik, Iceland",Whale Watching,Nature,Boat tour to see whales and puffins.,90,4.4,3,Old Harbour,0,0
+"Reykjavik, Iceland",Harpa Concert Hall,Architecture,Glass concert hall on the waterfront.,0,4.6,1,Harbour,1,0
+"Reykjavik, Iceland",Icelandic Food Walk,Food,"Lamb soup, skyr and local dishes.",110,4.8,3,Downtown,1,0
+"Reykjavik, Iceland",Sky Lagoon,Relaxation,Ocean-view geothermal lagoon.,70,4.7,2.5,Kópavogur,0,0
+"Zurich, Switzerland",Old Town and Grossmünster,History,Twin-towered church and old streets.,5,4.6,2,Altstadt,0,1
+"Zurich, Switzerland",Lake Zurich Cruise,Sightseeing,Boat ride on the lake.,10,4.6,1.5,Bürkliplatz,0,0
+"Zurich, Switzerland",Swiss National Museum,Museums,Swiss history and culture.,15,4.5,2,Hauptbahnhof,1,0
+"Zurich, Switzerland",Mount Rigi Day Trip,Nature,Mountain railway and Alpine views.,120,4.8,8,Lucerne,0,1
+"Zurich, Switzerland",Lindt Home of Chocolate,Food,Chocolate museum and tasting.,17,4.5,2,Kilchberg,1,0
+"Zurich, Switzerland",Uetliberg Hike,Nature,Zurich's local mountain.,10,4.6,3,Uetliberg,0,0
+"Zurich, Switzerland",Fondue Dinner,Food,Swiss cheese fondue.,45,4.5,2,Niederdorf,1,0
+"Zurich, Switzerland",Kunsthaus Zürich,Art,Art from the Middle Ages to today.,25,4.6,2,Heimplatz,1,0
+"Kraków, Poland",Wawel Castle,History,Royal castle and cathedral.,15,4.7,2.5,Wawel Hill,1,1
+"Kraków, Poland",Main Market Square,Sightseeing,One of Europe's largest medieval squares.,0,4.8,1.5,Old Town,0,1
+"Kraków, Poland",Wieliczka Salt Mine,History,Underground chapels carved from salt.,35,4.7,3,Wieliczka,1,0
+"Kraków, Poland",Auschwitz-Birkenau Memorial,History,Guided visit to the former Nazi camp.,30,4.9,6,Oświęcim,0,0
+"Kraków, Poland",Kazimierz Food Tour,Food,"Pierogi, zapiekanka and Polish vodka.",45,4.8,3,Kazimierz,0,0
+"Kraków, Poland",Schindler's Factory Museum,Museums,Kraków under occupation in WWII.,10,4.6,2,Podgórze,1,0
+"Kraków, Poland",Vistula River Walk,Nature,Riverside walk below Wawel.,0,4.5,1.5,Vistula Boulevards,0,0
+"Kraków, Poland",Pierogi Cooking Class,Food,Learn to make Polish dumplings.,40,4.8,3,Old Town,1,0
+"Dubrovnik, Croatia",City Walls Walk,History,Walk the walls around the old city.,40,4.8,2,Old Town,0,1
+"Dubrovnik, Croatia",Sea Kayaking,Adventure,Paddle around the walls to Lokrum Island.,40,4.7,3,Pile Gate,0,1
+"Dubrovnik, Croatia",Lokrum Island,Nature,"Island with gardens, peacocks and swimming.",20,4.6,3,Lokrum,0,0
+"Dubrovnik, Croatia",Mount Srđ Cable Car,Sightseeing,Views over the old town and islands.,30,4.6,1.5,Srđ,0,0
+"Dubrovnik, Croatia",Game of Thrones Tour,Family,Filming locations in the old town.,30,4.5,2,Old Town,0,0
+"Dubrovnik, Croatia",Seafood Dinner,Food,Fresh Adriatic seafood.,50,4.5,2,Old Port,0,0
+"Dubrovnik, Croatia",Rector's Palace,History,Gothic-Renaissance palace museum.,15,4.4,1,Old Town,1,0
+"Dubrovnik, Croatia",Banje Beach,Relaxation,Beach with old town views.,0,4.4,3,Ploče,0,0
+"Brussels, Belgium",Grand-Place,Architecture,Ornate guildhalls around the central square.,0,4.9,1,City Centre,0,1
+"Brussels, Belgium",Belgian Chocolate Workshop,Food,Make your own pralines.,45,4.8,2,Sablon,1,1
+"Brussels, Belgium",Atomium,Sightseeing,Giant model of an iron crystal.,17,4.4,1.5,Heysel,1,0
+"Brussels, Belgium",Magritte Museum,Art,Surrealist works by René Magritte.,12,4.5,1.5,Mont des Arts,1,0
+"Brussels, Belgium",Waffle and Beer Tasting,Food,Belgian beers and waffles.,40,4.6,2,City Centre,1,0
+"Brussels, Belgium",Comic Strip Center,Family,Tintin and Belgian comic art.,12,4.4,1.5,Rue des Sables,1,0
+"Brussels, Belgium",Bruges Day Trip,Sightseeing,Canals and medieval streets of Bruges.,60,4.8,8,Bruges,0,0
+"Brussels, Belgium",Parc du Cinquantenaire,Nature,Park with a triumphal arch.,0,4.6,1.5,Etterbeek,0,0
+"New York, USA",Metropolitan Museum of Art,Museums,"Two million works spanning 5,000 years.",30,4.8,3,Upper East Side,1,1
+"New York, USA",Statue of Liberty and Ellis Island,History,Ferry to Lady Liberty and the immigration museum.,25,4.6,4,Battery Park,0,1
+"New York, USA",Broadway Show,Nightlife,A musical in the Theater District.,120,4.8,3,Theater District,1,1
+"New York, USA",Central Park Bike Ride,Nature,"Ride past the lakes, bridges and lawns.",20,4.7,2,Central Park,0,0
+"New York, USA",Top of the Rock,Sightseeing,Skyline views including the Empire State Building.,45,4.7,1,Rockefeller Center,0,0
+"New York, USA",Brooklyn Bridge Walk,Sightseeing,Walk across to DUMBO.,0,4.8,1.5,Brooklyn Bridge,0,0
+"New York, USA",Chelsea Market and High Line,Food,Food hall and elevated park.,25,4.6,2.5,Chelsea,0,0
+"New York, USA",Pizza Tour,Food,New York's classic pizzerias.,60,4.7,3,Greenwich Village,0,0
+"Philadelphia, USA",Independence Hall and Liberty Bell,History,Where the Declaration and Constitution were signed.,0,4.7,2,Old City,1,1
+"Philadelphia, USA",Philadelphia Museum of Art and Rocky Steps,Art,Major art museum and the famous steps.,30,4.8,3,Fairmount,1,1
+"Philadelphia, USA",Reading Terminal Market,Food,"Cheesesteaks, Amish baked goods and more.",15,4.7,1.5,Center City,1,1
+"Philadelphia, USA",Eastern State Penitentiary,History,Historic prison turned museum.,21,4.7,2,Fairmount,1,0
+"Philadelphia, USA",Museum of the American Revolution,Museums,"The story of the Revolution, including Washington's tent.",25,4.8,2.5,Old City,1,0
+"Philadelphia, USA",Magic Gardens,Art,Mosaic art environment by Isaiah Zagar.,15,4.7,1,South Street,0,0
+"Philadelphia, USA",Franklin Institute,Family,Hands-on science museum.,25,4.7,3,Logan Square,1,0
+"Philadelphia, USA",Schuylkill River Trail,Nature,Riverside walking and biking trail.,0,4.8,2,Schuylkill Banks,0,0
+"Washington, D.C., USA",National Mall Monuments,History,"Lincoln Memorial, Washington Monument and war memorials.",0,4.8,3,National Mall,0,1
+"Washington, D.C., USA",National Air and Space Museum,Museums,"Aircraft and spacecraft, free entry.",0,4.7,2.5,National Mall,1,1
+"Washington, D.C., USA",U.S. Capitol Tour,History,Free guided tour of the Capitol.,0,4.7,1.5,Capitol Hill,1,0
+"Washington, D.C., USA",Smithsonian Natural History Museum,Family,The Hope Diamond and dinosaur hall.,0,4.7,2.5,National Mall,1,0
+"Washington, D.C., USA",Georgetown Walk,Local Culture,"Historic streets, shops and the waterfront.",0,4.6,2,Georgetown,0,0
+"Washington, D.C., USA",Monuments by Moonlight,Sightseeing,Evening tour of the lit-up memorials.,45,4.7,2.5,National Mall,0,0
+"Washington, D.C., USA",National Gallery of Art,Art,Free museum with a Leonardo da Vinci.,0,4.8,2.5,National Mall,1,0
+"Washington, D.C., USA",Union Market,Food,Food hall with local vendors.,20,4.5,1.5,NoMa,1,0
+"Chicago, USA",Architecture River Cruise,Architecture,Learn about the skyline from the river.,55,4.9,1.5,Chicago River,0,1
+"Chicago, USA",Art Institute of Chicago,Art,American Gothic and Impressionist works.,35,4.8,3,Grant Park,1,1
+"Chicago, USA",Millennium Park and Cloud Gate,Sightseeing,"The famous ""Bean"" sculpture.",0,4.8,1,Loop,0,0
+"Chicago, USA",Deep-Dish Pizza,Food,Chicago-style deep-dish pizza.,30,4.5,1.5,River North,1,0
+"Chicago, USA",Skydeck at Willis Tower,Sightseeing,Glass ledge 103 floors up.,35,4.4,1,Loop,1,0
+"Chicago, USA",Navy Pier,Family,Lakefront pier with a Ferris wheel.,0,4.3,2,Streeterville,0,0
+"Chicago, USA",Blues Club Night,Nightlife,Live Chicago blues.,25,4.6,2.5,Lincoln Park,1,0
+"Chicago, USA",Lakefront Trail Bike Ride,Nature,18 miles along Lake Michigan.,25,4.7,2,Lakefront,0,0
+"San Francisco, USA",Golden Gate Bridge Walk,Sightseeing,Walk or bike across the bridge.,0,4.8,2,Presidio,0,1
+"San Francisco, USA",Alcatraz Island,History,Ferry to the former federal prison.,45,4.7,3,Pier 33,1,1
+"San Francisco, USA",Cable Car Ride,Local Culture,Classic hillside cable cars.,8,4.4,0.5,Powell Street,0,0
+"San Francisco, USA",Ferry Building Marketplace,Food,Local food hall and farmers market.,20,4.6,1.5,Embarcadero,1,0
+"San Francisco, USA",Golden Gate Park,Nature,"Gardens, museums and bison.",0,4.7,3,Richmond,0,0
+"San Francisco, USA",Chinatown Walk,Local Culture,The oldest Chinatown in North America.,0,4.4,1.5,Chinatown,0,0
+"San Francisco, USA",Muir Woods Redwoods,Nature,Walk among giant redwood trees.,15,4.8,4,Mill Valley,0,0
+"San Francisco, USA",Sausalito Bike and Ferry,Adventure,"Bike over the bridge, ferry back.",40,4.7,4,Fisherman's Wharf,0,0
+"Los Angeles, USA",Griffith Observatory,Sightseeing,Views of the Hollywood Sign and the city.,0,4.8,2,Griffith Park,1,1
+"Los Angeles, USA",Getty Center,Art,"Art, architecture and gardens on a hilltop.",0,4.8,3,Brentwood,1,1
+"Los Angeles, USA",Universal Studios Hollywood,Family,Theme park and studio tour.,120,4.5,8,Universal City,0,0
+"Los Angeles, USA",Santa Monica Pier and Beach,Relaxation,Classic pier and beach.,0,4.5,3,Santa Monica,0,0
+"Los Angeles, USA",Hollywood Walk of Fame,Sightseeing,Stars on the sidewalk.,0,4.1,1,Hollywood,0,0
+"Los Angeles, USA",Grand Central Market,Food,"Tacos, egg sandwiches and more.",20,4.6,1.5,Downtown,1,0
+"Los Angeles, USA",Venice Beach Boardwalk,Local Culture,Street performers and skate park.,0,4.3,2,Venice,0,0
+"Los Angeles, USA",Hollywood Sign Hike,Nature,Trail to the best views of the sign.,0,4.7,2.5,Griffith Park,0,0
+"Miami, USA",South Beach,Relaxation,White sand and Art Deco backdrop.,0,4.6,3,Miami Beach,0,1
+"Miami, USA",Art Deco Walking Tour,Architecture,Pastel Art Deco buildings.,35,4.7,1.5,Ocean Drive,0,0
+"Miami, USA",Wynwood Walls,Art,Outdoor street-art museum.,12,4.5,1.5,Wynwood,0,1
+"Miami, USA",Little Havana Food Tour,Food,"Cuban coffee, sandwiches and pastries.",65,4.8,2.5,Calle Ocho,0,0
+"Miami, USA",Everglades Airboat Tour,Adventure,Airboat ride to see alligators.,45,4.5,2,Everglades,0,0
+"Miami, USA",Vizcaya Museum and Gardens,History,Italian Renaissance-style villa on the bay.,25,4.7,2,Coconut Grove,1,0
+"Miami, USA",Biscayne Bay Cruise,Sightseeing,Boat tour past celebrity homes.,30,4.3,1.5,Bayside,0,0
+"Miami, USA",Salsa Night,Nightlife,Live Latin music and dancing.,20,4.5,3,Little Havana,1,0
+"New Orleans, USA",French Quarter Walk,History,"Balconies, courtyards and Jackson Square.",0,4.7,2,French Quarter,0,1
+"New Orleans, USA",Live Jazz on Frenchmen Street,Nightlife,Live jazz in small clubs.,10,4.8,3,Marigny,1,1
+"New Orleans, USA",Café du Monde Beignets,Food,Beignets and café au lait.,8,4.5,0.5,Decatur Street,0,0
+"New Orleans, USA",National WWII Museum,Museums,One of the top history museums in the US.,35,4.9,4,Warehouse District,1,1
+"New Orleans, USA",Garden District Tour,Architecture,Mansions and the Lafayette Cemetery.,25,4.7,2,Garden District,0,0
+"New Orleans, USA",Creole Cooking Class,Food,"Gumbo, jambalaya and pralines.",75,4.8,3,French Quarter,1,0
+"New Orleans, USA",Swamp Boat Tour,Adventure,Bayou wildlife and alligators.,50,4.6,3,Bayou,0,0
+"New Orleans, USA",Steamboat Natchez Cruise,Sightseeing,Mississippi River on a steamboat.,40,4.4,2,Riverfront,0,0
+"Las Vegas, USA",The Strip at Night,Sightseeing,"Casinos, lights and the Bellagio fountains.",0,4.6,2,Las Vegas Strip,0,1
+"Las Vegas, USA",Grand Canyon Day Trip,Nature,Day trip to the canyon and Skywalk.,130,4.7,12,Grand Canyon West,0,1
+"Las Vegas, USA",Cirque du Soleil Show,Nightlife,Acrobatic show on the Strip.,110,4.8,1.5,Las Vegas Strip,1,1
+"Las Vegas, USA",High Roller Observation Wheel,Sightseeing,One of the world's tallest wheels.,30,4.5,0.5,The LINQ,1,0
+"Las Vegas, USA",Red Rock Canyon,Nature,Desert hiking near the city.,15,4.8,3,Red Rock,0,0
+"Las Vegas, USA",Neon Museum,History,Historic Las Vegas signs.,25,4.6,1,Downtown,0,0
+"Las Vegas, USA",Buffet Dinner,Food,A classic Vegas buffet.,60,4.3,1.5,Las Vegas Strip,1,0
+"Las Vegas, USA",Fremont Street Experience,Nightlife,Light canopy and street shows.,0,4.4,2,Downtown,0,0
+"Honolulu, USA",Pearl Harbor National Memorial,History,USS Arizona Memorial and museums.,0,4.8,3,Pearl Harbor,1,1
+"Honolulu, USA",Diamond Head Hike,Nature,Crater summit with ocean views.,5,4.7,2,Diamond Head,0,1
+"Honolulu, USA",Waikiki Surf Lesson,Adventure,Beginner surf lesson.,80,4.7,2,Waikiki Beach,0,0
+"Honolulu, USA",Hanauma Bay Snorkeling,Nature,Snorkel with tropical fish.,25,4.6,3,Hanauma Bay,0,0
+"Honolulu, USA",Polynesian Cultural Center,Local Culture,"Island villages, dances and a luau.",90,4.6,6,Laie,0,0
+"Honolulu, USA",Shave Ice and Poke Tasting,Food,Local Hawaiian treats.,20,4.6,1,Waikiki,0,0
+"Honolulu, USA",North Shore Day Trip,Sightseeing,Big-wave beaches and turtles.,80,4.6,8,North Shore,0,0
+"Honolulu, USA",Iolani Palace,History,The only royal palace in the US.,30,4.6,1.5,Downtown,1,0
+"Toronto, Canada",CN Tower,Sightseeing,Glass floor and city views.,45,4.6,1.5,Entertainment District,1,1
+"Toronto, Canada",Niagara Falls Day Trip,Nature,Boat ride to the falls.,90,4.7,9,Niagara Falls,0,1
+"Toronto, Canada",St. Lawrence Market,Food,Peameal bacon sandwiches and local food.,15,4.7,1.5,Old Town,1,0
+"Toronto, Canada",Royal Ontario Museum,Museums,Natural history and world cultures.,25,4.6,3,Queen's Park,1,0
+"Toronto, Canada",Distillery District,Shopping,Victorian industrial buildings with shops.,0,4.6,2,Distillery District,0,0
+"Toronto, Canada",Toronto Islands,Nature,Ferry to beaches and skyline views.,9,4.6,3,Toronto Islands,0,0
+"Toronto, Canada",Kensington Market,Local Culture,Vintage shops and global food.,0,4.5,1.5,Kensington,0,0
+"Toronto, Canada",Hockey Hall of Fame,Family,Hockey history and the Stanley Cup.,25,4.5,2,Union Station,1,0
+"Vancouver, Canada",Stanley Park Seawall,Nature,Walk or bike around the park.,0,4.8,2.5,Stanley Park,0,1
+"Vancouver, Canada",Capilano Suspension Bridge,Adventure,Bridge and treetop walks in the rainforest.,60,4.5,2.5,North Vancouver,0,1
+"Vancouver, Canada",Granville Island Market,Food,Public market and artisan shops.,15,4.7,2,Granville Island,1,0
+"Vancouver, Canada",Grouse Mountain,Nature,"Gondola, views and grizzly refuge.",60,4.5,4,North Vancouver,0,0
+"Vancouver, Canada",Gastown Walk,History,Cobblestone streets and the steam clock.,0,4.4,1,Gastown,0,0
+"Vancouver, Canada",Whale Watching,Nature,Orcas and humpbacks in the Salish Sea.,130,4.6,5,Granville Island,0,0
+"Vancouver, Canada",Museum of Anthropology,Museums,First Nations art and totem poles.,25,4.7,2,UBC,1,0
+"Vancouver, Canada",Sushi Dinner,Food,Vancouver is known for its sushi.,45,4.6,1.5,West End,1,0
+"Montreal, Canada",Old Montreal Walk,History,Cobblestone streets and historic buildings.,0,4.7,2,Old Montreal,0,1
+"Montreal, Canada",Notre-Dame Basilica,Architecture,Gothic Revival interior with deep blue ceiling.,15,4.8,1,Old Montreal,1,1
+"Montreal, Canada",Mount Royal Park,Nature,Lookout over the city.,0,4.7,2,Mont-Royal,0,0
+"Montreal, Canada",Jean-Talon Market,Food,Local produce and maple products.,10,4.6,1.5,Little Italy,0,0
+"Montreal, Canada",Bagel and Smoked Meat Tour,Food,Montreal bagels and smoked meat sandwiches.,60,4.7,3,Plateau,0,0
+"Montreal, Canada",Montreal Museum of Fine Arts,Art,Art from around the world.,25,4.7,2.5,Golden Square Mile,1,0
+"Montreal, Canada",Biodôme,Family,Four ecosystems under one roof.,22,4.5,2,Olympic Park,1,0
+"Montreal, Canada",Plateau Street Art,Art,Murals around Saint-Laurent Boulevard.,0,4.5,1.5,Plateau,0,0
+"Mexico City, Mexico",Teotihuacan Pyramids,History,Climb the Pyramid of the Sun.,50,4.8,6,Teotihuacan,0,1
+"Mexico City, Mexico",National Museum of Anthropology,Museums,Mexico's greatest pre-Hispanic collection.,5,4.9,3,Chapultepec,1,1
+"Mexico City, Mexico",Frida Kahlo Museum,Art,The Blue House where Frida lived.,15,4.6,1.5,Coyoacán,1,0
+"Mexico City, Mexico",Taco Tour,Food,Street tacos with a local guide.,45,4.9,3,Roma Norte,0,1
+"Mexico City, Mexico",Xochimilco Boats,Local Culture,Colorful boats on ancient canals.,30,4.5,2.5,Xochimilco,0,0
+"Mexico City, Mexico",Zócalo and Cathedral,History,Main square and Metropolitan Cathedral.,0,4.6,1.5,Centro Histórico,0,0
+"Mexico City, Mexico",Lucha Libre Night,Nightlife,Mexican wrestling show.,25,4.6,2.5,Arena México,1,0
+"Mexico City, Mexico",Chapultepec Castle,History,Hilltop castle and history museum.,5,4.7,2,Chapultepec,1,0
+"Cancún, Mexico",Chichén Itzá Day Trip,History,Mayan pyramid and a cenote swim.,90,4.7,11,Yucatán,0,1
+"Cancún, Mexico",Isla Mujeres Catamaran,Relaxation,Snorkeling and beach time.,80,4.6,7,Isla Mujeres,0,1
+"Cancún, Mexico",Cenote Swimming,Nature,Swim in natural limestone pools.,40,4.8,4,Ruta de los Cenotes,0,0
+"Cancún, Mexico",Underwater Museum Snorkel,Adventure,Sculptures under the sea.,50,4.4,2.5,MUSA,0,0
+"Cancún, Mexico",Tulum Ruins,History,Mayan ruins above the beach.,60,4.6,6,Tulum,0,0
+"Cancún, Mexico",Xcaret Park,Family,Nature and culture theme park.,120,4.7,10,Playa del Carmen,0,0
+"Cancún, Mexico",Playa Delfines,Relaxation,Public beach with turquoise water.,0,4.8,3,Hotel Zone,0,0
+"Cancún, Mexico",Mexican Cooking Class,Food,"Salsas, tamales and mole.",70,4.8,3,Cancún,1,0
+"Rio de Janeiro, Brazil",Christ the Redeemer,Sightseeing,The statue above the city.,20,4.7,3,Corcovado,0,1
+"Rio de Janeiro, Brazil",Sugarloaf Mountain Cable Car,Sightseeing,Cable car to the peak at sunset.,30,4.8,2.5,Urca,0,1
+"Rio de Janeiro, Brazil",Copacabana Beach,Relaxation,Famous beach and promenade.,0,4.6,3,Copacabana,0,0
+"Rio de Janeiro, Brazil",Selarón Steps,Art,Colorful tiled staircase.,0,4.5,0.5,Lapa,0,0
+"Rio de Janeiro, Brazil",Samba Night in Lapa,Nightlife,Live samba in Lapa's bars.,20,4.6,3,Lapa,1,0
+"Rio de Janeiro, Brazil",Tijuca Forest Hike,Nature,Urban rainforest and waterfalls.,40,4.7,4,Tijuca,0,0
+"Rio de Janeiro, Brazil",Maracanã Stadium Tour,Family,Brazil's legendary football stadium.,15,4.5,1.5,Maracanã,1,0
+"Rio de Janeiro, Brazil",Botanical Garden,Nature,Royal palms and tropical plants.,10,4.7,2,Jardim Botânico,0,0
+"Buenos Aires, Argentina",Tango Show and Dinner,Nightlife,Dinner with a professional tango show.,80,4.7,3,San Telmo,1,1
+"Buenos Aires, Argentina",La Boca and Caminito,Local Culture,Colorful houses and street tango.,0,4.3,1.5,La Boca,0,1
+"Buenos Aires, Argentina",Recoleta Cemetery,History,"Elaborate tombs, including Eva Perón's.",15,4.7,1.5,Recoleta,0,0
+"Buenos Aires, Argentina",Steakhouse Dinner,Food,Argentine beef at a parrilla.,50,4.8,2,Palermo,1,0
+"Buenos Aires, Argentina",San Telmo Market,Shopping,Antiques and Sunday street fair.,0,4.6,2,San Telmo,1,0
+"Buenos Aires, Argentina",Teatro Colón Tour,Architecture,One of the world's great opera houses.,25,4.8,1,Microcentro,1,0
+"Buenos Aires, Argentina",Palermo Parks,Nature,Rose garden and lakes.,0,4.6,2,Palermo,0,0
+"Buenos Aires, Argentina",Tigre Delta Day Trip,Nature,River delta boat trip.,50,4.5,6,Tigre,0,0
+"Lima, Peru",Ceviche Food Tour,Food,"Ceviche, pisco sours and Peruvian cuisine.",70,4.9,3.5,Miraflores,0,1
+"Lima, Peru",Historic Centre of Lima,History,Plaza de Armas and colonial buildings.,0,4.6,2,Centro,0,1
+"Lima, Peru",Larco Museum,Museums,Pre-Columbian art and gardens.,15,4.8,2,Pueblo Libre,1,0
+"Lima, Peru",Barranco Neighborhood,Art,Bohemian district with street art.,0,4.6,2,Barranco,0,0
+"Lima, Peru",Miraflores Cliff Walk,Nature,Ocean cliffs and parks.,0,4.6,1.5,Miraflores,0,0
+"Lima, Peru",Paragliding over the Coast,Adventure,Tandem flight over the cliffs.,80,4.8,0.5,Miraflores,0,0
+"Lima, Peru",Magic Water Circuit,Family,Evening fountain light show.,2,4.5,1.5,Parque de la Reserva,0,0
+"Lima, Peru",Huaca Pucllana,History,Adobe pyramid in the city.,5,4.5,1,Miraflores,0,0
+"Cusco, Peru",Machu Picchu Day Trip,History,Train and bus to the Inca citadel.,300,4.9,14,Machu Picchu,0,1
+"Cusco, Peru",Sacred Valley Tour,History,"Pisac, Ollantaytambo and Inca terraces.",50,4.7,9,Sacred Valley,0,1
+"Cusco, Peru",Rainbow Mountain Hike,Adventure,High-altitude hike to striped mountains.,60,4.5,12,Vinicunca,0,0
+"Cusco, Peru",Sacsayhuamán,History,Massive Inca stone walls above the city.,20,4.7,2,Cusco,0,0
+"Cusco, Peru",San Pedro Market,Food,Local market with juices and soups.,5,4.5,1.5,San Pedro,1,0
+"Cusco, Peru",Plaza de Armas and Cathedral,History,Colonial cathedral built on Inca foundations.,10,4.7,1.5,Centro,0,0
+"Cusco, Peru",Peruvian Cooking Class,Food,Cook lomo saltado and more.,60,4.8,3,Cusco,1,0
+"Cusco, Peru",Chocolate Museum Workshop,Food,Bean-to-bar chocolate making.,30,4.6,2,Centro,1,0
+"Cartagena, Colombia",Walled City Walk,History,Colorful colonial streets inside the walls.,0,4.8,2,Centro Histórico,0,1
+"Cartagena, Colombia",Castillo San Felipe,History,Spanish fortress overlooking the city.,8,4.6,1.5,San Lázaro,0,0
+"Cartagena, Colombia",Rosario Islands Boat Trip,Relaxation,Caribbean beaches and snorkeling.,70,4.4,8,Islas del Rosario,0,1
+"Cartagena, Colombia",Getsemaní Street Art,Art,Murals and lively plazas.,0,4.7,1.5,Getsemaní,0,0
+"Cartagena, Colombia",Colombian Food Tour,Food,"Arepas, fresh fruit and seafood.",55,4.8,3,Centro,0,0
+"Cartagena, Colombia",Salsa Night,Nightlife,Dance at a local salsa bar.,15,4.6,3,Getsemaní,1,0
+"Cartagena, Colombia",Mud Volcano,Adventure,Float in a mud volcano.,35,4.1,4,Totumo,0,0
+"Cartagena, Colombia",Sunset Sail,Sightseeing,Sunset on a sailboat.,50,4.6,2,Bay of Cartagena,0,0
+"Tokyo, Japan",Senso-ji Temple,History,Tokyo's oldest temple and Nakamise shopping street.,0,4.6,1.5,Asakusa,0,1
+"Tokyo, Japan",Shibuya Crossing and Sky,Sightseeing,The famous crossing from street level and the rooftop.,17,4.7,1.5,Shibuya,0,1
+"Tokyo, Japan",Tsukiji Outer Market Food Walk,Food,"Sushi, tamagoyaki and street snacks.",50,4.7,2.5,Tsukiji,0,1
+"Tokyo, Japan",Meiji Shrine,History,Shinto shrine in a forest.,0,4.7,1.5,Harajuku,0,0
+"Tokyo, Japan",teamLab Planets,Art,Immersive digital art museum.,30,4.6,2,Toyosu,1,0
+"Tokyo, Japan",Akihabara Anime and Games,Shopping,"Electronics, anime and arcades.",0,4.4,2,Akihabara,1,0
+"Tokyo, Japan",Izakaya Evening,Nightlife,Food and drinks in small izakayas.,50,4.7,3,Shinjuku,1,0
+"Tokyo, Japan",Mount Fuji Day Trip,Nature,Lake Ashi and views of Mount Fuji.,90,4.6,10,Hakone,0,0
+"Kyoto, Japan",Fushimi Inari Shrine,History,Thousands of orange torii gates.,0,4.8,2.5,Fushimi,0,1
+"Kyoto, Japan",Kinkaku-ji Golden Pavilion,Architecture,Gold-leaf temple over a pond.,4,4.6,1,Kita,0,1
+"Kyoto, Japan",Arashiyama Bamboo Grove,Nature,Walk through towering bamboo.,0,4.5,1.5,Arashiyama,0,0
+"Kyoto, Japan",Gion Evening Walk,Local Culture,Historic geisha district.,20,4.6,1.5,Gion,0,0
+"Kyoto, Japan",Tea Ceremony,Local Culture,Traditional matcha ceremony.,35,4.8,1,Higashiyama,1,0
+"Kyoto, Japan",Nishiki Market,Food,"Known as Kyoto's kitchen, with local snacks.",20,4.4,1.5,Nakagyo,1,0
+"Kyoto, Japan",Kiyomizu-dera Temple,History,Wooden stage over the hillside.,3,4.7,1.5,Higashiyama,0,0
+"Kyoto, Japan",Nara Deer Park Day Trip,Family,Friendly deer and the giant Buddha.,20,4.7,6,Nara,0,0
+"Osaka, Japan",Dotonbori Street Food,Food,"Takoyaki, okonomiyaki and neon lights.",30,4.6,2,Namba,0,1
+"Osaka, Japan",Osaka Castle,History,Castle museum and park.,5,4.4,2,Chuo,1,1
+"Osaka, Japan",Universal Studios Japan,Family,Theme park with Super Nintendo World.,70,4.5,10,Konohana,0,0
+"Osaka, Japan",Kuromon Market,Food,Fresh seafood and wagyu skewers.,25,4.3,1.5,Nippombashi,1,0
+"Osaka, Japan",Umeda Sky Building,Sightseeing,Floating garden observatory.,15,4.5,1,Umeda,0,0
+"Osaka, Japan",Shinsekai District,Local Culture,Retro district and Tsutenkaku Tower.,0,4.3,1.5,Naniwa,0,0
+"Osaka, Japan",Okonomiyaki Cooking Class,Food,Make Osaka's savory pancake.,50,4.8,2,Namba,1,0
+"Osaka, Japan",Kaiyukan Aquarium,Family,Whale sharks and the Pacific Ring of Fire.,20,4.6,2.5,Osaka Bay,1,0
+"Seoul, South Korea",Gyeongbokgung Palace,History,Joseon palace and guard ceremony.,3,4.6,2,Jongno,0,1
+"Seoul, South Korea",Bukchon Hanok Village,Local Culture,Traditional houses on hillside lanes.,0,4.4,1.5,Bukchon,0,0
+"Seoul, South Korea",Korean BBQ Dinner,Food,Grill your own meat at the table.,35,4.7,2,Mapo,1,1
+"Seoul, South Korea",Myeongdong Shopping and Street Food,Shopping,Skincare shops and street snacks.,20,4.4,2.5,Myeongdong,0,0
+"Seoul, South Korea",N Seoul Tower,Sightseeing,City views from Namsan Mountain.,20,4.5,1.5,Namsan,0,0
+"Seoul, South Korea",DMZ Tour,History,Border area between the two Koreas.,80,4.6,8,Paju,0,0
+"Seoul, South Korea",Gwangjang Market,Food,Bindaetteok and mung bean pancakes.,15,4.6,1.5,Jongno,1,0
+"Seoul, South Korea",Hanbok Rental and Palace Photos,Local Culture,Wear traditional dress at the palaces.,20,4.6,3,Jongno,0,0
+"Beijing, China",Great Wall at Mutianyu,History,Restored section of the Great Wall.,60,4.8,7,Mutianyu,0,1
+"Beijing, China",Forbidden City,History,Imperial palace of the Ming and Qing dynasties.,10,4.7,3,Dongcheng,0,1
+"Beijing, China",Temple of Heaven,Architecture,Imperial altar and park.,5,4.6,2,Dongcheng,0,0
+"Beijing, China",Peking Duck Dinner,Food,Beijing's signature roast duck.,40,4.7,2,Qianmen,1,0
+"Beijing, China",Summer Palace,History,Lakeside imperial garden.,8,4.7,3,Haidian,0,0
+"Beijing, China",Hutong Rickshaw Tour,Local Culture,Old alleyways and courtyard homes.,30,4.4,2,Shichahai,0,0
+"Beijing, China",Tiananmen Square,History,One of the largest public squares.,0,4.4,1,Dongcheng,0,0
+"Beijing, China",Kung Fu Show,Nightlife,Martial arts stage show.,35,4.4,1.5,Chaoyang,1,0
+"Shanghai, China",The Bund at Night,Sightseeing,Colonial waterfront facing the Pudong skyline.,0,4.8,1.5,Huangpu,0,1
+"Shanghai, China",Shanghai Tower Observation Deck,Sightseeing,One of the highest observation decks.,25,4.6,1.5,Pudong,1,1
+"Shanghai, China",Yu Garden,History,Classical Chinese garden.,6,4.4,1.5,Old City,0,0
+"Shanghai, China",Xiaolongbao Food Tour,Food,Soup dumplings and local snacks.,50,4.7,3,Old City,0,0
+"Shanghai, China",Shanghai Museum,Museums,"Chinese bronzes, ceramics and calligraphy.",0,4.7,2.5,People's Square,1,0
+"Shanghai, China",French Concession Walk,Architecture,Tree-lined streets and villas.,0,4.6,2,Xuhui,0,0
+"Shanghai, China",Zhujiajiao Water Town,Local Culture,Canal town with stone bridges.,30,4.3,5,Qingpu,0,0
+"Shanghai, China",Huangpu River Cruise,Sightseeing,Night cruise past the lights.,20,4.5,1,The Bund,0,0
+"Hong Kong, China",Victoria Peak Tram,Sightseeing,Tram to city and harbor views.,15,4.6,2,The Peak,0,1
+"Hong Kong, China",Star Ferry,Sightseeing,Classic harbor crossing.,1,4.7,0.5,Tsim Sha Tsui,0,0
+"Hong Kong, China",Dim Sum Breakfast,Food,Har gow and siu mai at a teahouse.,20,4.7,1.5,Central,1,1
+"Hong Kong, China",Tian Tan Buddha and Ngong Ping,Sightseeing,Cable car to the giant bronze Buddha.,35,4.6,5,Lantau Island,0,0
+"Hong Kong, China",Temple Street Night Market,Shopping,Street market with food stalls.,0,4.2,2,Yau Ma Tei,0,0
+"Hong Kong, China",Dragon's Back Hike,Nature,Ridge hike to a beach.,0,4.7,3,Shek O,0,0
+"Hong Kong, China",Symphony of Lights,Nightlife,Nightly light and laser show.,0,4.3,0.5,Victoria Harbour,0,0
+"Hong Kong, China",M+ Museum,Art,Visual culture museum on the waterfront.,15,4.6,2.5,West Kowloon,1,0
+"Singapore, Singapore",Gardens by the Bay,Nature,Supertrees and climate-controlled domes.,25,4.8,3,Marina Bay,0,1
+"Singapore, Singapore",Hawker Centre Food Tour,Food,"Chicken rice, laksa and satay.",40,4.8,3,Chinatown,0,1
+"Singapore, Singapore",Marina Bay Sands SkyPark,Sightseeing,Observation deck over the bay.,30,4.5,1,Marina Bay,0,0
+"Singapore, Singapore",Singapore Zoo and Night Safari,Family,Open-concept zoo and evening safari.,50,4.7,5,Mandai,0,0
+"Singapore, Singapore",Sentosa Island,Relaxation,"Beaches, cable car and attractions.",0,4.5,5,Sentosa,0,0
+"Singapore, Singapore",Chinatown and Little India Walk,Local Culture,"Temples, shops and heritage streets.",0,4.6,2.5,Chinatown,0,0
+"Singapore, Singapore",National Gallery Singapore,Art,Southeast Asian art.,15,4.7,2.5,Civic District,1,0
+"Singapore, Singapore",Singapore River Cruise,Sightseeing,Bumboat ride past the skyline.,20,4.5,0.5,Clarke Quay,0,0
+"Bangkok, Thailand",Grand Palace and Wat Phra Kaew,History,Royal palace and the Emerald Buddha.,15,4.6,2.5,Rattanakosin,0,1
+"Bangkok, Thailand",Wat Arun,Architecture,Temple of Dawn on the river.,3,4.7,1,Thonburi,0,1
+"Bangkok, Thailand",Street Food Night Tour,Food,"Pad thai, mango sticky rice and more.",45,4.8,3.5,Chinatown,0,1
+"Bangkok, Thailand",Wat Pho and Reclining Buddha,History,Giant reclining Buddha and massage school.,9,4.7,1.5,Rattanakosin,0,0
+"Bangkok, Thailand",Floating Market Day Trip,Local Culture,Boats selling fruit and food.,35,4.2,6,Damnoen Saduak,0,0
+"Bangkok, Thailand",Thai Massage,Relaxation,Traditional Thai massage.,15,4.7,1,Wat Pho,1,0
+"Bangkok, Thailand",Chatuchak Weekend Market,Shopping,Thousands of stalls.,0,4.5,3,Chatuchak,0,0
+"Bangkok, Thailand",Rooftop Bar Sunset,Nightlife,Drinks above the city.,25,4.6,2,Silom,0,0
+"Hanoi, Vietnam",Old Quarter Walk,Local Culture,36 streets of shops and street food.,0,4.6,2,Hoan Kiem,0,1
+"Hanoi, Vietnam",Ha Long Bay Cruise,Nature,Limestone islands on a day cruise.,90,4.7,12,Ha Long Bay,0,1
+"Hanoi, Vietnam",Pho and Street Food Tour,Food,"Pho, bun cha and egg coffee.",30,4.9,3,Old Quarter,0,1
+"Hanoi, Vietnam",Hoan Kiem Lake,Nature,Lake and Ngoc Son Temple.,0,4.6,1,Hoan Kiem,0,0
+"Hanoi, Vietnam",Water Puppet Show,Family,Traditional Vietnamese puppetry.,8,4.4,1,Hoan Kiem,1,0
+"Hanoi, Vietnam",Temple of Literature,History,Vietnam's first university.,2,4.5,1,Dong Da,0,0
+"Hanoi, Vietnam",Train Street,Local Culture,Trains pass inches from cafés.,0,4.3,1,Old Quarter,0,0
+"Hanoi, Vietnam",Ho Chi Minh Mausoleum,History,Mausoleum and presidential palace grounds.,0,4.4,1.5,Ba Dinh,1,0
+"Bali, Indonesia",Tegallalang Rice Terraces,Nature,Green terraced rice fields.,5,4.4,2,Ubud,0,1
+"Bali, Indonesia",Uluwatu Temple and Kecak Dance,Local Culture,Cliff temple and fire dance at sunset.,15,4.6,3,Uluwatu,0,1
+"Bali, Indonesia",Sacred Monkey Forest,Nature,Forest temple full of monkeys.,6,4.5,1.5,Ubud,0,0
+"Bali, Indonesia",Mount Batur Sunrise Hike,Adventure,Volcano summit at sunrise.,50,4.7,7,Kintamani,0,0
+"Bali, Indonesia",Balinese Cooking Class,Food,Market visit and Balinese dishes.,35,4.9,5,Ubud,1,0
+"Bali, Indonesia",Surf Lesson in Canggu,Adventure,Beginner surfing lesson.,35,4.7,2,Canggu,0,0
+"Bali, Indonesia",Tirta Empul Temple,History,Holy spring water temple.,4,4.5,1.5,Tampaksiring,0,0
+"Bali, Indonesia",Seminyak Beach Sunset,Relaxation,Beach clubs and sunset.,0,4.5,2,Seminyak,0,0
+"Dubai, United Arab Emirates",Burj Khalifa At the Top,Sightseeing,Views from the world's tallest building.,45,4.7,1.5,Downtown,1,1
+"Dubai, United Arab Emirates",Desert Safari,Adventure,"Dune bashing, camels and a BBQ dinner.",60,4.6,6,Dubai Desert,0,1
+"Dubai, United Arab Emirates",Dubai Mall and Fountain Show,Shopping,Huge mall and dancing fountains.,0,4.7,3,Downtown,1,0
+"Dubai, United Arab Emirates",Old Dubai and Souks,Local Culture,Abra boat ride and gold and spice souks.,20,4.5,3,Deira,0,0
+"Dubai, United Arab Emirates",Museum of the Future,Museums,Exhibitions about future technology.,40,4.4,2,Sheikh Zayed Road,1,0
+"Dubai, United Arab Emirates",Dubai Marina Dhow Cruise,Nightlife,Dinner cruise among skyscrapers.,40,4.4,2,Dubai Marina,0,0
+"Dubai, United Arab Emirates",Jumeirah Beach,Relaxation,Beach with Burj Al Arab views.,0,4.6,3,Jumeirah,0,0
+"Dubai, United Arab Emirates",Emirati Food Tour,Food,Traditional Emirati dishes.,60,4.8,3.5,Al Fahidi,0,0
+"New Delhi, India",Red Fort,History,Mughal fort of red sandstone.,8,4.4,2,Old Delhi,0,1
+"New Delhi, India",Humayun's Tomb,Architecture,Garden tomb that inspired the Taj Mahal.,8,4.7,1.5,Nizamuddin,0,1
+"New Delhi, India",Taj Mahal Day Trip,History,Day trip to the Taj Mahal and Agra Fort.,90,4.8,12,Agra,0,1
+"New Delhi, India",Old Delhi Food Walk,Food,"Parathas, chaat and jalebi.",30,4.7,3,Chandni Chowk,0,0
+"New Delhi, India",Qutub Minar,History,Tall minaret from the 12th century.,7,4.6,1.5,Mehrauli,0,0
+"New Delhi, India",Lotus Temple,Architecture,Flower-shaped Bahá'í temple.,0,4.5,1,Kalkaji,1,0
+"New Delhi, India",Dilli Haat Market,Shopping,Crafts and food from across India.,1,4.3,2,INA,0,0
+"New Delhi, India",India Gate Evening,Sightseeing,War memorial and evening crowds.,0,4.5,1,Rajpath,0,0
+"Marrakech, Morocco",Jemaa el-Fnaa Square,Local Culture,"Storytellers, food stalls and evening energy.",0,4.5,2,Medina,0,1
+"Marrakech, Morocco",Jardin Majorelle,Nature,Cobalt-blue garden and Berber Museum.,17,4.5,1.5,Gueliz,0,1
+"Marrakech, Morocco",Bahia Palace,Architecture,Tiled courtyards and painted ceilings.,7,4.5,1.5,Medina,0,0
+"Marrakech, Morocco",Souk Shopping Tour,Shopping,"Rugs, lamps and spices with a guide.",25,4.4,3,Medina,0,0
+"Marrakech, Morocco",Hammam and Spa,Relaxation,Traditional steam bath and scrub.,40,4.6,2,Medina,1,0
+"Marrakech, Morocco",Atlas Mountains Day Trip,Nature,Berber villages and valleys.,50,4.7,9,Atlas Mountains,0,0
+"Marrakech, Morocco",Moroccan Cooking Class,Food,Tagine and couscous.,45,4.9,4,Medina,1,0
+"Marrakech, Morocco",Agafay Desert Dinner,Adventure,Camel ride and dinner under the stars.,70,4.6,5,Agafay,0,0
+"Cairo, Egypt",Pyramids of Giza,History,The last standing wonder of the ancient world.,25,4.7,4,Giza,0,1
+"Cairo, Egypt",Grand Egyptian Museum,Museums,Tutankhamun's treasures.,30,4.8,3,Giza,1,1
+"Cairo, Egypt",Khan el-Khalili Bazaar,Shopping,Historic market for spices and crafts.,0,4.4,2,Islamic Cairo,0,0
+"Cairo, Egypt",Nile Felucca Ride,Sightseeing,Sailboat ride at sunset.,15,4.5,1,Nile,0,0
+"Cairo, Egypt",Saqqara and Step Pyramid,History,Egypt's oldest pyramid.,20,4.7,3,Saqqara,0,0
+"Cairo, Egypt",Koshary Food Tour,Food,"Koshary, falafel and Egyptian sweets.",25,4.7,3,Downtown,0,0
+"Cairo, Egypt",Citadel of Saladin,History,Medieval fortress and Muhammad Ali Mosque.,10,4.5,2,Citadel,0,0
+"Cairo, Egypt",Coptic Cairo,History,Hanging Church and ancient churches.,0,4.5,2,Old Cairo,1,0
+"Cape Town, South Africa",Table Mountain Cableway,Nature,Cable car to the flat-topped mountain.,25,4.8,3,Table Mountain,0,1
+"Cape Town, South Africa",Cape Peninsula and Cape of Good Hope,Sightseeing,Coastal drive and penguins.,80,4.8,9,Cape Point,0,1
+"Cape Town, South Africa",Boulders Beach Penguins,Family,African penguin colony.,10,4.6,1.5,Simon's Town,0,0
+"Cape Town, South Africa",Robben Island,History,Prison where Nelson Mandela was held.,25,4.5,3.5,V&A Waterfront,0,0
+"Cape Town, South Africa",Winelands Day Trip,Food,Wine tasting in Stellenbosch and Franschhoek.,80,4.8,8,Stellenbosch,0,0
+"Cape Town, South Africa",Bo-Kaap Walk and Cooking,Local Culture,Cape Malay cooking in a colorful neighborhood.,50,4.8,3,Bo-Kaap,1,0
+"Cape Town, South Africa",Kirstenbosch Gardens,Nature,Botanical garden below the mountain.,15,4.8,2.5,Newlands,0,0
+"Cape Town, South Africa",V&A Waterfront,Shopping,Harbor shops and restaurants.,0,4.6,2,V&A Waterfront,0,0
+"Nairobi, Kenya",Nairobi National Park Safari,Nature,Lions and rhinos with a city skyline.,80,4.6,5,Nairobi National Park,0,1
+"Nairobi, Kenya",Elephant Orphanage,Family,Baby elephants at feeding time.,15,4.7,1.5,Sheldrick Trust,0,1
+"Nairobi, Kenya",Giraffe Centre,Family,Feed endangered Rothschild giraffes.,15,4.6,1.5,Karen,0,0
+"Nairobi, Kenya",Karen Blixen Museum,History,Home of the Out of Africa author.,12,4.4,1,Karen,1,0
+"Nairobi, Kenya",Kazuri Beads Workshop,Local Culture,Handmade ceramic beads.,0,4.6,1,Karen,1,0
+"Nairobi, Kenya",Nyama Choma Dinner,Food,Kenyan grilled meat.,25,4.5,2,Westlands,0,0
+"Nairobi, Kenya",Maasai Market,Shopping,Crafts and textiles.,0,4.2,2,Various,0,0
+"Nairobi, Kenya",Masai Mara Fly-in Safari,Adventure,Overnight safari in the Masai Mara.,600,4.9,24,Masai Mara,0,0
+"Sydney, Australia",Sydney Opera House Tour,Architecture,Behind the scenes of the Opera House.,30,4.7,1,Bennelong Point,1,1
+"Sydney, Australia",Bondi to Coogee Coastal Walk,Nature,Cliff walk past beaches and pools.,0,4.8,3,Bondi,0,1
+"Sydney, Australia",Harbour Bridge Climb,Adventure,Climb to the top of the bridge.,200,4.8,3.5,The Rocks,0,0
+"Sydney, Australia",Manly Ferry,Sightseeing,Ferry across the harbor.,6,4.7,1,Circular Quay,0,0
+"Sydney, Australia",Taronga Zoo,Family,Native animals with harbor views.,35,4.6,4,Mosman,0,0
+"Sydney, Australia",The Rocks Market,Shopping,Weekend market in the historic district.,0,4.4,1.5,The Rocks,0,0
+"Sydney, Australia",Blue Mountains Day Trip,Nature,Three Sisters and eucalyptus forests.,90,4.7,9,Blue Mountains,0,0
+"Sydney, Australia",Seafood at Sydney Fish Market,Food,Fresh oysters and prawns.,30,4.4,1.5,Pyrmont,1,0
+"Melbourne, Australia",Laneways and Street Art,Art,Hosier Lane and hidden laneways.,0,4.7,2,CBD,0,1
+"Melbourne, Australia",Great Ocean Road Day Trip,Nature,Twelve Apostles and coastal views.,90,4.8,12,Great Ocean Road,0,1
+"Melbourne, Australia",Queen Victoria Market,Food,Historic market with food stalls.,15,4.6,2,CBD,0,0
+"Melbourne, Australia",Coffee Culture Tour,Food,Melbourne's famous café scene.,40,4.7,2.5,CBD,1,0
+"Melbourne, Australia",Royal Botanic Gardens,Nature,Gardens near the city center.,0,4.8,2,South Yarra,0,0
+"Melbourne, Australia",National Gallery of Victoria,Art,Free art museum.,0,4.7,2.5,Southbank,1,0
+"Melbourne, Australia",Phillip Island Penguin Parade,Family,Little penguins coming ashore at dusk.,40,4.6,8,Phillip Island,0,0
+"Melbourne, Australia",Melbourne Cricket Ground Tour,Family,Tour of the famous stadium.,25,4.6,1.5,Richmond,1,0
+"Auckland, New Zealand",Sky Tower,Sightseeing,City views from the tallest tower.,25,4.5,1,CBD,1,1
+"Auckland, New Zealand",Waiheke Island Wine Tour,Food,"Ferry, vineyards and beaches.",90,4.8,7,Waiheke Island,0,1
+"Auckland, New Zealand",Auckland Museum,Museums,Māori and Pacific culture.,20,4.6,2.5,Auckland Domain,1,0
+"Auckland, New Zealand",Mount Eden Summit,Nature,Volcanic crater and views.,0,4.7,1.5,Mount Eden,0,0
+"Auckland, New Zealand",Rangitoto Island Hike,Adventure,Hike a young volcanic island.,30,4.7,5,Rangitoto,0,0
+"Auckland, New Zealand",Viaduct Harbour Dinner,Food,Seafood on the waterfront.,45,4.4,2,Viaduct Harbour,0,0
+"Auckland, New Zealand",Piha Beach Day Trip,Nature,Black-sand surf beach.,70,4.7,7,Piha,0,0
+"Auckland, New Zealand",Hobbiton Day Trip,Family,The Lord of the Rings film set.,130,4.8,10,Matamata,0,0
+"Queenstown, New Zealand",Milford Sound Cruise,Nature,Fjord cruise with waterfalls.,150,4.8,12,Fiordland,0,1
+"Queenstown, New Zealand",Skyline Gondola and Luge,Family,Gondola and luge track with lake views.,55,4.7,2,Bob's Peak,0,1
+"Queenstown, New Zealand",Shotover Jet Boat,Adventure,High-speed jet boat through a canyon.,90,4.7,1,Shotover River,0,0
+"Queenstown, New Zealand",Kawarau Bungy Jump,Adventure,The original commercial bungy jump.,190,4.8,1.5,Kawarau Bridge,0,0
+"Queenstown, New Zealand",Arrowtown Walk,History,Gold-rush village.,0,4.7,2,Arrowtown,0,0
+"Queenstown, New Zealand",Fergburger,Food,Famous local burger.,15,4.5,1,CBD,1,0
+"Queenstown, New Zealand",Lake Wakatipu Cruise,Sightseeing,Vintage steamship cruise.,60,4.5,1.5,Lake Wakatipu,0,0
+"Queenstown, New Zealand",Ben Lomond Track,Nature,Mountain hike above Queenstown.,0,4.8,7,Bob's Peak,0,0

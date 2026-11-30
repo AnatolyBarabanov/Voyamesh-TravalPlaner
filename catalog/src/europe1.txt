@@ -1,0 +1,108 @@
+## Florence, Italy
+Palazzo Pitti|Art|Explore the Medici palace and its galleries of Renaissance and Baroque art.|25|4.6|2.5|Oltrarno|1|M|
+Bargello Museum|Museums|See Michelangelo and Donatello sculptures in a medieval palace.|12|4.6|1.5|Bargello|1|M|gem
+Santa Croce Basilica|History|Visit the tombs of Michelangelo, Galileo and Machiavelli.|10|4.6|1|Piazza Santa Croce|1|A|
+Palazzo Vecchio and Tower|History|Tour the town hall's grand rooms and climb the Arnolfo Tower.|25|4.6|2|Piazza della Signoria|1|A|
+Oltrarno Artisan Workshops|Local Culture|Meet leather, paper and gold craftspeople in their studios.|0|4.5|2|Oltrarno|1|A|gem
+Gelato Tasting Walk|Food|Taste classic flavors at historic gelaterias across the center.|30|4.7|1.5|Historic Centre|0|A|fam
+Chianti Vineyard Day Trip|Food|Tour Tuscan wineries and villages with tastings and lunch.|130|4.8|8|Chianti|0|M|book;rom
+Fiesole Hill Village|Sightseeing|Ride the bus up to Roman ruins and views over Florence.|5|4.5|3|Fiesole|0|A|gem
+## Venice, Italy
+Grand Canal Vaporetto Ride|Sightseeing|Ride water bus line 1 past palaces along the Grand Canal.|10|4.6|1|Grand Canal|0|X|fam;icon
+St. Mark's Campanile|Sightseeing|Take the lift up the bell tower for views over the lagoon.|10|4.6|0.5|Piazza San Marco|0|M|
+Gallerie dell'Accademia|Art|See Venetian masters like Titian, Bellini and Tintoretto.|15|4.5|2|Dorsoduro|1|M|
+Scuola Grande di San Rocco|Art|View Tintoretto's huge painted ceilings and walls.|10|4.7|1|San Polo|1|A|gem
+Jewish Ghetto Walk|History|Walk through the world's first ghetto and its synagogues.|15|4.6|1.5|Cannaregio|0|M|
+Lido Beach Afternoon|Relaxation|Take a short boat ride to Venice's long sandy beach.|10|4.2|4|Lido|0|A|fam
+Mask-Making Workshop|Local Culture|Decorate your own Carnival mask with a local artisan.|45|4.8|2|Castello|1|A|fam;book
+Libreria Acqua Alta|Shopping|Browse the quirky bookshop stacked in gondolas and bathtubs.|0|4.4|0.5|Castello|1|X|
+## Milan, Italy
+Pinacoteca Ambrosiana|Art|See Caravaggio and Leonardo's Codex Atlanticus pages.|17|4.6|1.5|Piazza Pio XI|1|M|gem
+Monumental Cemetery|Architecture|Walk among elaborate sculpted tombs and chapels.|0|4.6|1.5|Cimitero Monumentale|0|M|gem
+Santa Maria delle Grazie|History|Visit the church and cloister home to the Last Supper.|0|4.6|0.5|Corso Magenta|1|M|
+Lake Como Day Trip|Nature|Take the train to Como and cruise to lakeside villages.|60|4.8|8|Lake Como|0|M|rom
+Quadrilatero della Moda|Shopping|Window-shop the famous designer streets of Milan.|0|4.4|2|Via Montenapoleone|0|A|
+Fondazione Prada|Art|Explore contemporary art in a converted distillery.|15|4.5|2|Largo Isarco|1|A|
+Pirelli HangarBicocca|Art|See giant contemporary installations in a former factory.|0|4.6|2|Bicocca|1|A|gem
+San Siro Stadium Tour|Sightseeing|Tour the home of AC Milan and Inter with its museum.|35|4.5|1.5|San Siro|1|A|fam
+## Paris, France
+Notre-Dame Cathedral|History|Visit the restored Gothic cathedral on Île de la Cité.|0|4.8|1|Île de la Cité|1|M|icon
+Sainte-Chapelle|Architecture|See walls of 13th-century stained glass glowing in the light.|13|4.8|1|Île de la Cité|1|M|icon
+Arc de Triomphe Rooftop|Sightseeing|Climb to the top for views down the Champs-Élysées.|16|4.7|1|Place Charles de Gaulle|0|E|
+Centre Pompidou|Art|Explore modern art in the inside-out building.|15|4.5|2.5|Beaubourg|1|A|
+Le Marais Walk|Local Culture|Wander medieval lanes, hidden squares and boutiques.|0|4.6|2|Le Marais|0|A|
+Catacombs of Paris|History|Walk the tunnels lined with the bones of millions.|29|4.6|1.5|Denfert-Rochereau|1|M|book
+Musée de l'Orangerie|Art|See Monet's giant Water Lilies panels.|12|4.7|1.5|Tuileries|1|M|
+Moulin Rouge Show|Nightlife|Watch the famous cabaret revue in Montmartre.|130|4.4|2|Pigalle|1|E|book;rom
+## Nice, France
+Old Town Nice Walk|Local Culture|Explore Vieux Nice's narrow lanes, chapels and squares.|0|4.6|2|Vieux Nice|0|M|
+Chagall National Museum|Art|See Marc Chagall's biblical paintings in a light-filled museum.|10|4.5|1.5|Cimiez|1|M|
+Villefranche-sur-Mer|Sightseeing|Take the train to a colorful harbor village and beach.|5|4.7|4|Villefranche-sur-Mer|0|A|gem
+Cap Ferrat Coastal Walk|Nature|Walk the coastal path around the Saint-Jean peninsula.|0|4.8|3|Saint-Jean-Cap-Ferrat|0|M|act
+MAMAC Modern Art Museum|Art|See pop art and new realism with a rooftop terrace.|10|4.3|1.5|Place Garibaldi|1|A|
+Russian Orthodox Cathedral|Architecture|Visit the onion-domed cathedral, the largest in Western Europe.|7|4.5|0.5|Boulevard du Tzarewitch|1|A|
+Port Lympia Seafood Lunch|Food|Eat fresh seafood by the colorful old port.|45|4.4|1.5|Port Lympia|0|A|
+Antibes and Picasso Museum|Art|Visit the seaside town and Picasso's castle museum.|20|4.6|5|Antibes|1|M|
+## Barcelona, Spain
+Casa Milà (La Pedrera)|Architecture|Walk Gaudí's wavy rooftop with its chimney sculptures.|30|4.6|1.5|Passeig de Gràcia|0|A|book
+Montjuïc Castle and Cable Car|Sightseeing|Ride the cable car to a hilltop fortress with sea views.|15|4.5|2.5|Montjuïc|0|A|fam
+Magic Fountain Show|Sightseeing|Watch the light and music fountain show at dusk.|0|4.5|1|Montjuïc|0|E|fam;rom
+Palau de la Música Catalana|Architecture|Tour the stunning modernist concert hall.|20|4.8|1|Sant Pere|1|M|
+Bunkers del Carmel|Sightseeing|Climb to old anti-aircraft bunkers for 360° city views.|0|4.7|1.5|El Carmel|0|E|gem;rom
+El Born Neighborhood|Local Culture|Wander medieval streets to the Santa Maria del Mar church.|0|4.6|2|El Born|0|A|
+Montserrat Day Trip|Nature|Visit the mountain monastery and hike rocky trails.|60|4.8|7|Montserrat|0|M|act
+FC Barcelona Stadium Tour|Sightseeing|Tour the Camp Nou experience and club museum.|28|4.6|2|Les Corts|1|A|fam
+## Madrid, Spain
+Thyssen-Bornemisza Museum|Art|See 800 years of European art in one collection.|13|4.7|2.5|Paseo del Prado|1|M|
+Plaza Mayor|History|Stand in the grand 17th-century arcaded square.|0|4.6|0.5|Centro|0|X|fam
+Temple of Debod|History|See an Egyptian temple rebuilt in a park at sunset.|0|4.6|0.5|Parque del Oeste|0|E|rom
+El Rastro Flea Market|Shopping|Browse the famous Sunday open-air market.|0|4.4|2|La Latina|0|M|
+Tapas Crawl in La Latina|Food|Hop between tapas bars on Cava Baja.|40|4.7|2.5|La Latina|1|E|
+Toledo Day Trip|History|Visit the walled medieval city of three cultures.|50|4.8|8|Toledo|0|M|
+Círculo de Bellas Artes Rooftop|Sightseeing|Enjoy rooftop views over Gran Vía.|5|4.6|1|Gran Vía|0|E|rom
+Royal Botanical Garden|Nature|Stroll 18th-century gardens beside the Prado.|4|4.6|1.5|Paseo del Prado|0|M|fam
+## Seville, Spain
+Casa de Pilatos|Architecture|Tour a palace mixing Mudéjar and Renaissance styles.|12|4.6|1.5|San Bartolomé|1|M|gem
+Maria Luisa Park|Nature|Walk shaded paths, fountains and pavilions.|0|4.7|1.5|Parque de María Luisa|0|M|fam
+Santa Cruz Quarter Walk|History|Wander the old Jewish quarter's narrow lanes.|0|4.7|2|Santa Cruz|0|M|
+Torre del Oro|History|Visit the 13th-century riverside watchtower.|3|4.4|0.5|Paseo de Colón|0|A|
+Palacio de las Dueñas|Architecture|See courtyards and gardens of the Alba family palace.|12|4.6|1|Calle Dueñas|0|M|gem
+Bullring of La Maestranza|History|Tour one of Spain's oldest bullrings and its museum.|10|4.4|1|Arenal|1|A|
+Córdoba Mezquita Day Trip|History|Visit the great Mosque-Cathedral of Córdoba.|60|4.8|8|Córdoba|1|M|book
+Sherry Tasting in a Bodega|Food|Taste Andalusian sherries and tapas in a traditional bodega.|35|4.5|1.5|Centro|1|E|
+## Lisbon, Portugal
+Miradouro da Senhora do Monte|Sightseeing|See Lisbon's best sunset view from a hilltop terrace.|0|4.8|1|Graça|0|E|rom;gem
+Gulbenkian Museum|Art|See a world-class collection from Egypt to Lalique.|10|4.7|2|Avenidas Novas|1|M|
+Oceanário de Lisboa|Family|Visit one of Europe's largest aquariums.|25|4.7|2.5|Parque das Nações|1|X|fam
+Bairro Alto Night|Nightlife|Join the street party in the hilltop bar district.|20|4.4|3|Bairro Alto|0|E|
+National Tile Museum|Museums|See centuries of Portuguese azulejo tiles.|8|4.6|1.5|Xabregas|1|M|gem
+Cascais Day Trip|Relaxation|Take the train to beaches and a seaside town.|10|4.6|6|Cascais|0|M|fam
+Feira da Ladra Flea Market|Shopping|Browse the "Thieves' Market" behind São Vicente.|0|4.3|2|Alfama|0|M|
+Santa Justa Lift|Sightseeing|Ride the iron elevator to Carmo for views.|6|4.3|0.5|Baixa|0|X|
+## Porto, Portugal
+São Bento Station Tiles|Architecture|See the station hall covered in blue azulejo scenes.|0|4.7|0.5|Baixa|1|X|
+Porto Cathedral|History|Visit the fortress-like cathedral and its cloister.|3|4.5|1|Batalha|1|M|
+Dom Luís I Bridge Walk|Sightseeing|Walk the upper deck of the iron bridge at sunset.|0|4.8|1|Ribeira|0|E|rom;icon
+Bolhão Market|Food|Shop for local food in the restored historic market.|0|4.5|1|Bolhão|1|M|
+Palácio da Bolsa|Architecture|Tour the stock exchange palace and its Arab Room.|12|4.6|1|Ribeira|1|A|
+Foz do Douro Seaside|Relaxation|Ride the tram to where the river meets the ocean.|5|4.5|3|Foz|0|A|fam
+Crystal Palace Gardens|Nature|Walk gardens with peacocks and river views.|0|4.6|1.5|Massarelos|0|M|fam
+Igreja do Carmo Tiles|Architecture|See the famous tiled side wall of this church.|0|4.5|0.5|Carmo|0|X|
+## London, United Kingdom
+National Gallery|Art|See Van Gogh, Turner and da Vinci at Trafalgar Square.|0|4.8|2.5|Trafalgar Square|1|M|icon
+Tate Modern|Art|Explore modern art in a former power station.|0|4.6|2.5|Bankside|1|A|
+Camden Market|Shopping|Browse stalls, street food and music in Camden.|0|4.5|2.5|Camden|0|A|
+Hyde Park and Kensington Gardens|Nature|Walk the park, the Serpentine and the Italian Gardens.|0|4.7|2|Hyde Park|0|M|fam
+Shakespeare's Globe|History|Tour or see a play in the rebuilt Elizabethan theater.|30|4.7|2|Bankside|0|E|book
+Greenwich and the Royal Observatory|History|Stand on the Prime Meridian and see the Cutty Sark.|25|4.7|4|Greenwich|0|M|fam
+Victoria and Albert Museum|Museums|See art, design and fashion across 5,000 years.|0|4.7|2.5|South Kensington|1|M|fam
+Warner Bros. Studio Tour|Family|Walk the sets of the Harry Potter films.|65|4.8|4|Leavesden|1|X|fam;book
+## Edinburgh, United Kingdom
+Calton Hill|Sightseeing|Climb to monuments and views over the city.|0|4.7|1|Calton Hill|0|E|rom
+Holyrood Palace|History|Tour the King's official residence in Scotland.|20|4.6|1.5|Holyrood|1|M|
+Royal Yacht Britannia|History|Explore the former royal yacht at Leith.|20|4.7|2|Leith|1|A|fam
+Scottish National Gallery|Art|See Scottish and European masterpieces.|0|4.7|1.5|The Mound|1|M|
+Victoria Street and Grassmarket|Shopping|Browse the colorful curved street and old market square.|0|4.6|1.5|Old Town|0|A|
+Camera Obscura|Family|Play with optical illusions and a rooftop camera view.|22|4.5|2|Royal Mile|1|X|fam
+Water of Leith Walkway|Nature|Walk the riverside path from Dean Village to Stockbridge.|0|4.6|2|Stockbridge|0|M|gem
+Traditional Ceilidh Night|Nightlife|Dance a Scottish ceilidh to live folk music.|15|4.6|3|Old Town|1|E|

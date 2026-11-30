@@ -1,0 +1,6 @@
+(trip-preferences
+  (interests Art Architecture)
+  (pace relaxed)
+  (priority Comfort)
+  (priority Local-Experiences)
+  (priority Budget))
