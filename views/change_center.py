@@ -1012,7 +1012,7 @@ def show_recent_changes(
                         "undo_change_"
                         f"{item['id']}"
                     ),
-                    use_container_width=True,
+                    width="stretch",
                 ):
 
                     try:

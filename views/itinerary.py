@@ -536,7 +536,7 @@ def show_date_selector(
                     f"{count} {'item' if count == 1 else 'items'}"
                 ),
                 type="primary" if day == selected else "secondary",
-                use_container_width=True,
+                width="stretch",
                 key=f"itinerary_day_{day.isoformat()}",
             ):
 
@@ -637,7 +637,7 @@ def show_plan_card(
                 key=(
                     f"edit_plan_{plan_id}"
                 ),
-                use_container_width=True,
+                width="stretch",
             ):
 
                 st.session_state[
@@ -663,7 +663,7 @@ def show_plan_card(
                         f"unprotect_plan_"
                         f"{plan_id}"
                     ),
-                    use_container_width=True,
+                    width="stretch",
                 ):
 
                     set_itinerary_plan_protected(
@@ -684,7 +684,7 @@ def show_plan_card(
                         f"protect_plan_"
                         f"{plan_id}"
                     ),
-                    use_container_width=True,
+                    width="stretch",
                 ):
 
                     set_itinerary_plan_protected(
@@ -717,7 +717,7 @@ def show_plan_card(
                         "Unprotect this plan "
                         "before removing it."
                     ),
-                    use_container_width=True,
+                    width="stretch",
                 )
 
             else:
@@ -728,7 +728,7 @@ def show_plan_card(
                     key=(
                         f"remove_plan_{plan_id}"
                     ),
-                    use_container_width=True,
+                    width="stretch",
                 ):
 
                     deleted = (
@@ -1088,7 +1088,7 @@ def show_add_plan(
         if st.button(
             "Add to Itinerary",
             type="primary",
-            use_container_width=True,
+            width="stretch",
             key="add_itinerary_plan",
         ):
 
@@ -1370,7 +1370,7 @@ def show_edit_plan(
             cancel = (
                 st.form_submit_button(
                     "Cancel",
-                    use_container_width=True,
+                    width="stretch",
                 )
             )
 
@@ -1380,7 +1380,7 @@ def show_edit_plan(
                 st.form_submit_button(
                     "Preview Changes",
                     type="primary",
-                    use_container_width=True,
+                    width="stretch",
                 )
             )
 
@@ -2160,7 +2160,7 @@ def show_change_preview(
 
         if st.button(
             "Back to Edit",
-            use_container_width=True,
+            width="stretch",
             key="change_preview_back",
         ):
 
@@ -2175,7 +2175,7 @@ def show_change_preview(
         if st.button(
             "Apply Changes",
             type="primary",
-            use_container_width=True,
+            width="stretch",
             key="apply_plan_changes",
         ):
 

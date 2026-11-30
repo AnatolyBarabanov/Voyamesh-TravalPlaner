@@ -289,7 +289,7 @@ def show_structuring_assistant(user_id, provider):
                 key=f"csa_example_{mode}_{example[:20]}",
                 on_click=set_state,
                 args=("csa_request", example),
-                use_container_width=True,
+                width="stretch",
             )
 
     if st.button(
@@ -345,7 +345,7 @@ def show_structuring_assistant(user_id, provider):
             "Approve & Save",
             icon=":material/check:",
             type="primary",
-            use_container_width=True,
+            width="stretch",
             disabled=decision is not None,
             key="csa_approve",
         ):
@@ -357,7 +357,7 @@ def show_structuring_assistant(user_id, provider):
         if st.button(
             "Reject",
             icon=":material/close:",
-            use_container_width=True,
+            width="stretch",
             disabled=decision is not None,
             key="csa_reject",
         ):
@@ -372,7 +372,7 @@ def show_structuring_assistant(user_id, provider):
             file_name="voyamesh_plan.md",
             mime="text/markdown",
             icon=":material/download:",
-            use_container_width=True,
+            width="stretch",
             key="csa_download",
         )
 
@@ -679,7 +679,7 @@ def show_dsl_builder(user_id, provider):
                 key=f"dsl_example_{example[:20]}",
                 on_click=set_state,
                 args=("dsl_request", example),
-                use_container_width=True,
+                width="stretch",
             )
 
     if st.button(
@@ -750,7 +750,7 @@ def show_activity_log(user_id):
             }
             for row in rows
         ],
-        use_container_width=True,
+        width="stretch",
         hide_index=True,
     )
 

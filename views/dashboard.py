@@ -231,7 +231,7 @@ def show_explore_destinations(open_create_trip):
             if st.button(
                 "Plan",
                 icon=":material/add:",
-                use_container_width=True,
+                width="stretch",
                 key=f"explore_destination_{city.lower().replace(' ', '_')}",
             ):
 
@@ -407,7 +407,7 @@ def show_trip_card(
 
         if st.button(
             button_label,
-            use_container_width=True,
+            width="stretch",
             key=f"dashboard_open_trip_{trip_id}",
         ):
 
@@ -692,7 +692,7 @@ def show_recent_activity(user_id, limit=5):
                 "Undo",
                 key=f"dashboard_undo_{row['id']}",
                 icon=":material/undo:",
-                use_container_width=True,
+                width="stretch",
             ):
                 try:
                     ok = undo_itinerary_change(row["id"], row["trip_id"])
@@ -853,7 +853,7 @@ def show_dashboard(
         if open_my_trips and st.button(
             "View All",
             icon=":material/arrow_forward:",
-            use_container_width=True,
+            width="stretch",
             key="dashboard_view_all",
         ):
             open_my_trips()

@@ -521,7 +521,7 @@ def show_activity_card(
             "Add to Trip",
             icon=":material/add:",
             type="primary",
-            use_container_width=True,
+            width="stretch",
             key=(
                 f"explore_add_"
                 f"{activity_id}"
@@ -1023,7 +1023,7 @@ def show_add_confirmation(
 
         if st.button(
             "Back to Explore",
-            use_container_width=True,
+            width="stretch",
             key="explore_confirmation_back",
         ):
 
@@ -1038,7 +1038,7 @@ def show_add_confirmation(
         if st.button(
             "Confirm Add to Trip",
             type="primary",
-            use_container_width=True,
+            width="stretch",
             key="explore_confirmation_add",
         ):
 

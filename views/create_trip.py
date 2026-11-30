@@ -418,7 +418,7 @@ def show_step_one():
             "Next: Budget",
             icon=":material/arrow_forward:",
             type="primary",
-            use_container_width=True,
+            width="stretch",
         )
 
     if submitted:
@@ -617,7 +617,7 @@ def show_step_two():
                 st.form_submit_button(
                     "Back",
                     icon=":material/arrow_back:",
-                    use_container_width=True,
+                    width="stretch",
                 )
             )
 
@@ -627,7 +627,7 @@ def show_step_two():
                     "Next: Preferences",
                     icon=":material/arrow_forward:",
                     type="primary",
-                    use_container_width=True,
+                    width="stretch",
                 )
             )
 
@@ -932,7 +932,7 @@ def show_step_three():
                 st.form_submit_button(
                     "Back",
                     icon=":material/arrow_back:",
-                    use_container_width=True,
+                    width="stretch",
                 )
             )
 
@@ -942,7 +942,7 @@ def show_step_three():
                     "Next: Reservations",
                     icon=":material/arrow_forward:",
                     type="primary",
-                    use_container_width=True,
+                    width="stretch",
                 )
             )
 
@@ -1134,7 +1134,7 @@ def show_add_reservation():
 
     if st.button(
         "Add Reservation",
-        use_container_width=True,
+        width="stretch",
         key="add_temp_reservation",
     ):
         if not reservation_name.strip():
@@ -1306,7 +1306,7 @@ def show_temporary_reservations():
                         "remove_temp_reservation_"
                         f"{index}"
                     ),
-                    use_container_width=True,
+                    width="stretch",
                 ):
                     reservations.pop(
                         index
@@ -1343,7 +1343,7 @@ def show_step_four():
         if st.button(
             "Back",
             icon=":material/arrow_back:",
-            use_container_width=True,
+            width="stretch",
             key="step4_back",
         ):
             previous_step()
@@ -1353,7 +1353,7 @@ def show_step_four():
             "Next: Review",
             icon=":material/arrow_forward:",
             type="primary",
-            use_container_width=True,
+            width="stretch",
             key="step4_continue",
         ):
             next_step()
@@ -1806,7 +1806,7 @@ def show_step_five(
         if st.button(
             "Back",
             icon=":material/arrow_back:",
-            use_container_width=True,
+            width="stretch",
             key="step5_back",
         ):
             previous_step()
@@ -1815,7 +1815,7 @@ def show_step_five(
         if st.button(
             "Create Trip",
             type="primary",
-            use_container_width=True,
+            width="stretch",
             key="step5_create_trip",
         ):
             save_trip(

@@ -368,7 +368,7 @@ def show_login():
         submitted = st.form_submit_button(
             "Log In",
             type="primary",
-            use_container_width=True,
+            width="stretch",
         )
 
     if submitted:
@@ -452,7 +452,7 @@ def show_register():
         submitted = st.form_submit_button(
             "Create Account",
             type="primary",
-            use_container_width=True,
+            width="stretch",
         )
 
     if submitted:
@@ -619,7 +619,7 @@ def show_global_navigation():
     if st.sidebar.button(
         "Dashboard",
         icon=":material/space_dashboard:",
-        use_container_width=True,
+        width="stretch",
         key="nav_dashboard",
     ):
 
@@ -628,7 +628,7 @@ def show_global_navigation():
     if st.sidebar.button(
         "My Trips",
         icon=":material/luggage:",
-        use_container_width=True,
+        width="stretch",
         key="nav_my_trips",
     ):
 
@@ -637,7 +637,7 @@ def show_global_navigation():
     if st.sidebar.button(
         "AI Assistant",
         icon=":material/auto_awesome:",
-        use_container_width=True,
+        width="stretch",
         key="nav_ai_assistant",
     ):
 
@@ -649,7 +649,7 @@ def show_global_navigation():
         "Create Trip",
         icon=":material/add:",
         type="primary",
-        use_container_width=True,
+        width="stretch",
         key="nav_create_trip",
     ):
 
@@ -706,7 +706,7 @@ def show_account_sidebar():
     if st.sidebar.button(
         get_theme_button_text(),
         icon=get_theme_icon(),
-        use_container_width=True,
+        width="stretch",
         key="theme_toggle",
     ):
 
@@ -717,7 +717,7 @@ def show_account_sidebar():
     if st.sidebar.button(
         "Log Out",
         icon=":material/logout:",
-        use_container_width=True,
+        width="stretch",
         key="logout_button",
     ):
 
@@ -841,7 +841,7 @@ def show_my_trips(
             "Create Trip",
             icon=":material/add:",
             type="primary",
-            use_container_width=True,
+            width="stretch",
             key="my_trips_create",
         ):
 
@@ -931,7 +931,7 @@ def show_my_trips(
 
                     if st.button(
                         "Open Trip",
-                        use_container_width=True,
+                        width="stretch",
                         key=(
                             "my_trip_open_"
                             f"{trip['id']}"
@@ -997,7 +997,7 @@ def show_trip_workspace_header(
         if st.button(
             "All Trips",
             icon=":material/arrow_back:",
-            use_container_width=True,
+            width="stretch",
             key="workspace_all_trips",
         ):
 
@@ -1053,7 +1053,7 @@ def show_trip_workspace_header(
                 tab,
                 icon=tab_icons[tab],
                 type=button_type,
-                use_container_width=True,
+                width="stretch",
                 key=(
                     "workspace_tab_"
                     f"{tab.lower().replace(' ', '_')}"

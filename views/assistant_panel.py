@@ -72,7 +72,7 @@ def _panel_body(user_id, current_trip):
             "Ask",
             icon=":material/send:",
             type="primary",
-            use_container_width=True,
+            width="stretch",
         )
 
     if history and st.button(
@@ -90,7 +90,7 @@ def _panel_body(user_id, current_trip):
         for index, example in enumerate(EXAMPLE_QUESTIONS[:4]):
             if st.button(
                 example,
-                use_container_width=True,
+                width="stretch",
                 key=f"assistant_example_{trip['id']}_{index}",
             ):
                 ask_question(trip, example, history)

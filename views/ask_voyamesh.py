@@ -195,7 +195,7 @@ def show_result(trip, result, turn_index, key_prefix="ask"):
                     if st.button(
                         label,
                         icon=icon,
-                        use_container_width=True,
+                        width="stretch",
                         type="primary" if index == 0 else "secondary",
                         key=f"{key_prefix}_{trip['id']}_{turn_index}_{index}",
                     ):
@@ -260,7 +260,7 @@ def show_ask_voyamesh(trip):
         if history and st.button(
             "Clear",
             icon=":material/delete_sweep:",
-            use_container_width=True,
+            width="stretch",
             key=f"ask_clear_{trip['id']}",
         ):
             st.session_state[history_key] = []
@@ -285,7 +285,7 @@ def show_ask_voyamesh(trip):
                 with columns[index % 2]:
                     if st.button(
                         question,
-                        use_container_width=True,
+                        width="stretch",
                         key=f"ask_example_{trip['id']}_{index}",
                     ):
                         st.session_state[f"ask_pending_{trip['id']}"] = question
