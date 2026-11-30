@@ -103,7 +103,7 @@ The Rome trip is built to show every feature (an over-full Friday, protected boo
 
 * `racket/DSL_1.rkt`, `racket/DSL_2.rkt` — the two DrRacket submission files (identical
   interpreters to the app's; `tests/test_prototypes.py` fails if they drift).
-* `prototypes/` — the four paradigm prototypes as runnable files with a README;
+* `prototypes/` — the four paradigm prototypes as runnable files;
   their test cases are automated in `tests/test_prototypes.py`.
 * **OOP integration (audit finding 1):** `models.py` was not used by the app. Create Trip now
   builds a `Trip` object, calls `Trip.validate()`, and saves `Trip.to_dict()`; the itinerary-rule
@@ -133,7 +133,7 @@ The Rome trip is built to show every feature (an over-full Friday, protected boo
 
 * `catalog/activities.csv` — 577 activities in 71 cities and 42 countries (Europe, the Americas, Asia,
   Africa and the Middle East, Oceania). Real attractions; prices and ratings are sample estimates.
-  See `catalog/README.md`.
+  The build steps are in `catalog/tools/build_catalog.py`.
 * `database.py` — `load_activity_catalog()` reads the CSV and `seed_activities()` inserts it with
   `INSERT OR IGNORE` on every start, so existing databases get the new cities. `get_destinations()`
   lists every destination with activities.
@@ -172,7 +172,7 @@ The Rome trip is built to show every feature (an over-full Friday, protected boo
 - New line-art illustrations (map, compass, suitcase) in ui_components.py, used for the
   "No trips match" and "No suggestions yet" empty states.
 - Photos: drop real photos into assets/destinations/<city>.jpg and assets/login.jpg to
-  replace the drawn covers (see assets/destinations/README.txt).
+  replace the drawn covers (one image per city slug, for example rome.jpg).
 
 ## Round 8 — richer Explore database
 
